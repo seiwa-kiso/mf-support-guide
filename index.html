@@ -259,10 +259,10 @@
 <h4>動画の操作手順</h4>
 <ol class="steps">
 <li><strong>配布案内から最新版ZIPをダウンロードする。</strong>Chatworkの配布案内にあるダウンロードリンク、または<a href="https://drive.google.com/drive/folders/1ReYhdObfsJOnxgKJ4Q_li9oy1NdMFmNa" target="_blank" rel="noopener noreferrer">Googleドライブの配布フォルダ</a>を開き、最新版の <code>MF業務サポート_v○.○.○_初回導入・更新共通.zip</code> をPCに保存します。</li>
-<li><strong>ZIPを開いて「すべて展開」を押す。</strong>ダウンロードしたZIPを開き、エクスプローラー上部の「すべて展開」を押します。ZIPのままではChromeに読み込めません。</li>
-<li><strong>デスクトップなどへ展開する。</strong>展開先の「参照」から保存場所を選び、「フォルダーの選択」→「展開」を押します。中に <code>manifest.json</code> がある「MF業務サポート」フォルダが読み込み対象です。導入後は、このフォルダを削除・移動・名前変更しないでください。</li>
+<li><strong>ZIPを開いて「すべて展開」を押す。</strong>ダウンロードしたZIPを開き、エクスプローラー上部の「すべて展開」を押します。展開後、ZIPの中にあったバージョン付きフォルダが作られます。ZIPのままではChromeに読み込めません。</li>
+<li><strong>デスクトップなどへ展開する。</strong>展開先の「参照」から保存場所を選び、「フォルダーの選択」→「展開」を押します。展開後にできる <code>MF業務サポート_v4.47.0</code> フォルダを開かずに選択します。中に <code>manifest.json</code> が直接入っているこのフォルダが読み込み対象です。導入後は、削除・移動・名前変更しないでください。</li>
 <li><strong>Chromeの拡張機能管理画面を開く。</strong>Chrome右上の拡張機能アイコン（パズルの形）から「拡張機能を管理」を押します。アドレスバーに <code>chrome://extensions/</code> と入力しても開けます。右上の「デベロッパー モード」をオンにします（動画では、すでにオンになっています）。</li>
-<li><strong>「MF業務サポート」フォルダを読み込む。</strong>「パッケージ化されていない拡張機能を読み込む」を押し、展開した「MF業務サポート」フォルダを選んで「フォルダーの選択」を押します。<code>manifest.json</code> が直接入っているフォルダを選び、ZIPやその外側のフォルダは選びません。</li>
+<li><strong>バージョン付きフォルダを読み込む。</strong>「パッケージ化されていない拡張機能を読み込む」を押し、展開してできた <code>MF業務サポート_v4.47.0</code> フォルダを選んで「フォルダーの選択」を押します。<code>manifest.json</code> が直接入っているこのフォルダを選び、ZIPやZIPの外側のフォルダは選びません。</li>
 <li><strong>登録とバージョンを確認する。</strong>一覧に「MF業務サポート」が表示されたら、「詳細」でバージョンと「ソース」の「ロード元」を確認します。MoneyForwardを開いている場合は、その画面も再読み込みしてください。</li>
 </ol>
 </div>
@@ -289,9 +289,9 @@
 </div>
 <h4>動画の操作手順</h4>
 <ol class="steps">
-<li><strong>最新版ZIPをダウンロードして展開する。</strong>Chatworkの配布案内、または<a href="https://drive.google.com/drive/folders/1ReYhdObfsJOnxgKJ4Q_li9oy1NdMFmNa" target="_blank" rel="noopener noreferrer">Googleドライブの配布フォルダ</a>から最新版の共通ZIPをダウンロードします。ZIPを開いて「すべて展開」を押し、展開したフォルダを開きます。</li>
+<li><strong>最新版ZIPをダウンロードして展開する。</strong>Chatworkの配布案内、または<a href="https://drive.google.com/drive/folders/1ReYhdObfsJOnxgKJ4Q_li9oy1NdMFmNa" target="_blank" rel="noopener noreferrer">Googleドライブの配布フォルダ</a>から最新版の共通ZIPをダウンロードします。ZIPを開いて「すべて展開」を押し、展開後にできる <code>MF業務サポート_v4.47.0</code> フォルダを開きます。</li>
 <li><strong>現在使用中のフォルダを確認する。</strong>Chrome右上の拡張機能アイコンから「拡張機能を管理」を開き、「MF業務サポート」の「詳細」を押します。下へスクロールして「ソース」の「ロード元」を押すと、使用中のフォルダを開けます。上書き前に、そのフォルダ全体を別の場所へコピーしてバックアップしてください（バックアップ操作は動画には含まれていません）。</li>
-<li><strong>最新版の「中身」をすべてコピーする。</strong>今回展開した「MF業務サポート」を開き、<code>manifest.json</code> や各ファイル・サブフォルダをすべて選んでコピーします。外側の「MF業務サポート」フォルダごと入れる操作ではありません。</li>
+<li><strong>最新版の「中身」をすべてコピーする。</strong>今回展開した <code>MF業務サポート_v4.47.0</code> フォルダを開き、<code>manifest.json</code> や各ファイル・サブフォルダをすべて選んでコピーします。ZIPから展開したバージョン付きフォルダごと、使用中のフォルダへ入れる操作ではありません。</li>
 <li><strong>使用中のフォルダへ貼り付けて置き換える。</strong>手順2で確認した使用中のフォルダへ貼り付けます。「同じ名前のファイルがあります」と表示されたら「ファイルを置き換える」を選びます。使用中のフォルダ自体は削除・移動・名前変更しないでください。</li>
 <li><strong>Chromeで拡張機能を再読み込みする。</strong>拡張機能の管理画面へ戻り、更新した「MF業務サポート」の再読み込みボタン（丸い矢印）を押します。「詳細」を開いている場合は、左上の戻る矢印で一覧へ戻れます。</li>
 <li><strong>バージョンを確認し、MoneyForwardも再読み込みする。</strong>「MF業務サポート」の表示バージョンを配布ZIPと照合します。開いているMoneyForwardの画面も再読み込みして完了です（MoneyForward画面の再読み込みは動画には含まれていません）。</li>
@@ -305,7 +305,7 @@
 <h3>うまく導入・更新できない場合</h3>
 <ol class="steps">
 <li>ZIPを「すべて展開」しているか確認します。</li>
-<li>初回導入では、<code>manifest.json</code> が直接入っているフォルダを選んでいるか確認します。</li>
+<li>初回導入では、展開後にできた <code>MF業務サポート_v4.47.0</code> フォルダを選んでいるか確認します（その中に <code>manifest.json</code> が直接入っています）。</li>
 <li>更新では、「ロード元」で確認した使用中のフォルダへ、最新版の中身を上書きしているか確認します。</li>
 <li>Chromeで拡張機能を再読み込みし、MoneyForwardの画面も再読み込みしているか確認します。</li>
 </ol>
