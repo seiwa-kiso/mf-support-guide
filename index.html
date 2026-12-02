@@ -119,7 +119,7 @@
 <span class="badge">非公式・公開ガイド</span>
 <h1>MF業務サポート 導入・更新ガイド</h1>
 <p>MoneyForwardクラウド会計などの業務を助ける Chrome 拡張機能の、導入・更新方法と更新情報です。</p>
-<p>通常版：<strong>v4.46.1</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
+<p>通常版：<strong>v4.47.0</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
 </div>
 </header>
 <nav class="toc"><div class="wrap">
@@ -132,8 +132,8 @@
 <a href="plus.html">Plus専用ガイド</a>
 </div></nav>
 <div class="guide-layout">
-<aside class="guide-sidebar" aria-label="機能一覧"><details id="sidebar-disclosure" open><summary>機能一覧 <span>38</span></summary><nav class="sidebar-content" aria-label="機能別の操作ガイド"><a class="sidebar-overview" href="#list">すべての機能を見る</a>
-<div class="sidebar-group"><h2>入力・修正<span>7</span></h2><ul>
+<aside class="guide-sidebar" aria-label="機能一覧"><details id="sidebar-disclosure" open><summary>機能一覧 <span>40</span></summary><nav class="sidebar-content" aria-label="機能別の操作ガイド"><a class="sidebar-overview" href="#list">すべての機能を見る</a>
+<div class="sidebar-group"><h2>入力・修正<span>8</span></h2><ul>
 <li><a href="#f-line-edit" data-feature-link>仕訳帳 明細の一括修正</a></li>
 <li><a href="#f-subitem" data-feature-link>補助科目クイック追加</a></li>
 <li><a href="#f-dict" data-feature-link>摘要辞書</a></li>
@@ -141,6 +141,7 @@
 <li><a href="#f-rule-keep" data-feature-link>ルール更新なしで明細を登録</a></li>
 <li><a href="#f-excise-settle" data-feature-link>消費税精算ボタン<span class="update-marker update-marker-fix">修正</span></a></li>
 <li><a href="#f-item-purge" data-feature-link>勘定科目の一括削除（慎重に利用）</a></li>
+<li><a href="#f-item-disable" data-feature-link>使っていない勘定科目をまとめてオフ<span class="update-marker update-marker-new">NEW</span></a></li>
 </ul></div>
 <div class="sidebar-group"><h2>監査・チェック<span>6</span></h2><ul>
 <li><a href="#f-keshikomi" data-feature-link>消込チェック・消込照合</a></li>
@@ -150,11 +151,12 @@
 <li><a href="#f-voucher" data-feature-link>証憑を別ウィンドウで確認</a></li>
 <li><a href="#f-tag" data-feature-link>突合タグ付け</a></li>
 </ul></div>
-<div class="sidebar-group"><h2>分析・レポート<span>4</span></h2><ul>
+<div class="sidebar-group"><h2>分析・レポート<span>5</span></h2><ul>
 <li><a href="#f-monthly" data-feature-link>月次分析</a></li>
 <li><a href="#f-mgmt" data-feature-link>経営状況レポート</a></li>
 
 <li><a href="#f-forecast" data-feature-link>決算予測</a></li>
+<li><a href="#f-corp-tax" data-feature-link>法人税等の確定サポート<span class="update-marker update-marker-new">NEW</span></a></li>
 </ul></div>
 <div class="sidebar-group"><h2>帳簿表示・出力<span>13</span></h2><ul>
 <li><a href="#f-trial-print" data-feature-link>試算表の一括PDF出力<span class="update-marker update-marker-fix">修正</span></a></li>
@@ -183,10 +185,10 @@
 </ul></div>
 </nav></details></aside>
 <main class="wrap">
-<section class="box" id="update-20261126" aria-labelledby="update-20261126-title">
-<h3 id="update-20261126-title">通常版 v4.46.1 の修正（2026年11月26日）</h3>
-<p>マネーフォワードの残高試算表の画面変更に対応しました。PDF出力の2つのボタンを「エクスポート」の左に戻し、消費税精算で残高を読み込めない不具合を修正しました。</p>
-<p><a href="#update-history-20261126">今回の修正内容</a> ／ <a href="#guide">通常版のダウンロード・更新方法</a> ／ <a href="#update-image-20261125">前回（v4.46.0）の紹介画像</a></p>
+<section class="box" id="update-20261202" aria-labelledby="update-20261202-title">
+<h3 id="update-20261202-title">通常版 v4.47.0 の更新（2026年12月2日）</h3>
+<p>法人税等の確定サポートと、使っていない勘定科目をまとめてオフにする機能を追加しました。MJS書式PDFの表示修正、MFの画面・データ構造が変わったときの案内も含みます。</p>
+<p><a href="#update-history-20261202">今回の更新内容</a> ／ <a href="#guide">通常版のダウンロード・更新方法</a></p>
 </section>
 <h2 id="list">できること</h2>
 <div class="fgrid">
@@ -197,6 +199,7 @@
 <a class="fcard" href="#f-rule-keep"><span class="ico">🛡️</span><h3>ルール更新なしで明細を登録 </h3><p>ルール適用済みの明細で、更新を伴わない詳細登録へ進めます。</p></a>
 <a class="fcard" href="#f-excise-settle"><span class="ico">🧮</span><h3>消費税精算ボタン<span class="update-marker update-marker-fix">修正</span></h3><p>仮受・仮払消費税の精算前残高を伝票の金額欄に入れ直します。</p></a>
 <a class="fcard" href="#f-item-purge"><span class="ico">🗑️</span><h3>勘定科目の一括削除 </h3><p>MFが削除可能とする科目を選んで削除します。初期オフ。</p></a>
+<a class="fcard" href="#f-item-disable"><span class="ico">☑️</span><h3>使っていない勘定科目をまとめてオフ<span class="update-marker update-marker-new">NEW</span></h3><p>推移表で動きがない科目を候補にして、「使用する」のチェックを外します。</p></a>
 <a class="fcard" href="#f-keshikomi"><span class="ico">✅</span><h3>消込チェック・消込照合 </h3><p>計上と支払を照合し、未消込金額を強調。「一覧・検索」から確認できます。</p></a>
 <a class="fcard" href="#f-anomaly"><span class="ico">🔍</span><h3>いつもと違う仕訳</h3><p>取引先ごとの、普段と違う勘定科目・金額・税区分を知らせます。</p></a>
 <a class="fcard" href="#f-aiprompt"><span class="ico">🤖</span><h3>AI監査プロンプト</h3><p>仕訳帳・総勘定元帳の内容を、AIに確認させる文章に整えて書き出します。</p></a>
@@ -207,6 +210,7 @@
 <a class="fcard" href="#f-mgmt"><span class="ico">📊</span><h3>経営状況レポート </h3><p>主要指標・グラフとAI回答をまとめ、説明文の編集・追加、要確認事項の掲載設定や業種別の見方に対応します。</p></a>
 
 <a class="fcard" href="#f-forecast"><span class="ico">📉</span><h3>決算予測</h3><p>推移表から、予測方法や調整事項を設定してA4横・2枚の決算予測資料を作ります。 操作動画あり。</p></a>
+<a class="fcard" href="#f-corp-tax"><span class="ico">🧾</span><h3>法人税等の確定サポート<span class="update-marker update-marker-new">NEW</span></h3><p>MJSの年税額から、計上後の数字とMFへ入力する仕訳を計算します。</p></a>
 <a class="fcard" href="#f-trial-print"><span class="ico">📄</span><h3>試算表の一括PDF出力 <span class="update-marker update-marker-fix">修正</span></h3><p>画面ごとに出力する表を選び、まとめてA4横のPDFにします。旧版の操作動画あり。</p></a>
 <a class="fcard" href="#f-mjs-print"><span class="ico">📄</span><h3>試算表のMJS書式PDF出力 <span class="update-marker update-marker-fix">修正</span></h3><p>残高試算表など4種類の帳票をMJSに近い書式で、A4横のPDFにします。</p></a>
 <a class="fcard" href="#f-compare-month"><span class="ico">📊</span><h3>前期比較の単月・累計表示 </h3><p>前期比較の単月と累計を左右に並べ、A4横で印刷できます。</p></a>
@@ -231,7 +235,7 @@
 </div>
 <!-- ============ 導入・更新方法 ============ -->
 <h2 id="guide">導入・更新方法</h2>
-<p><strong>現在配布中（v4.46.1）：</strong><a href="https://drive.google.com/file/d/1VKt2jOfEQF5zyWC_jge8ntE4EE29GZsK/view" target="_blank" rel="noopener noreferrer">通常版の初回導入・更新共通ZIPをダウンロード（Drive）</a></p>
+<p><strong>現在配布中（v4.47.0）：</strong><a href="https://drive.google.com/file/d/1K1YJ2gcjdqqoxnIHF05aM1Vu2Fp3ibmq/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版の初回導入・更新共通ZIPをダウンロード（Drive）</a></p>
 <p>配布ZIPは初回導入・2回目以降の更新で共通です。初めて使う方は「① 初めて導入する」、すでに使っている方は「② 2回目以降の更新」へ進んでください。</p>
 <p>Chatworkの配布案内のリンク、またはGoogleドライブの配布フォルダから最新版ZIPをダウンロードします。Googleドライブ上で「コピーを作成」する必要はありません。</p>
 <details class="ver" open id="guide-first-install">
@@ -739,10 +743,29 @@
 <details class="ver"><summary>39. 借入返済の資金繰り見通し</summary><div class="body"><p>返済計画表を読み込み、12か月の資金繰り表を作ります。</p></div></details>
 <details class="ver"><summary>40. 消費税精算ボタン</summary><div class="body"><p>消費税精算仕訳の仮受・仮払の入力欄に精算前の残高を入れます。保存は自動ではありません。</p></div></details>
 </div>
+<section class="feature" id="f-corp-tax">
+<h3>法人税等の確定サポート <span class="update-marker update-marker-new">NEW</span></h3>
+<p>残高試算表の金額をMJSへ転記し、MJSで計算した法人税等の年税額を入れると、計上後の利益・繰越利益剰余金・未払法人税等と、MFに入力する差額仕訳を表示します。</p>
+<ol class="steps"><li>法人税等以外の決算整理を終え、MFの「残高試算表」を開きます。</li><li>「エクスポート」の左の「法人税等の確定サポート」を押します。</li><li>表示されたMFの数字をMJSへ入力し、法人税・地方法人税、住民税、事業税・特別法人事業税の年税額を入力します。</li><li>計上後の数字をMJSへ入力し、表示された仕訳をMFへ手入力します。</li><li>仕訳登録後に「MFの数字と照合する」を押して一致を確認します。</li></ol>
+<div class="note">MFへの自動登録はしません。表示される税額や仕訳を確認し、仕訳は担当者がMFへ入力してください。入力した税額はタブ内だけで使い、保存されません。</div>
+</section>
+<section class="feature" id="f-item-disable">
+<h3>使っていない勘定科目をまとめてオフ <span class="update-marker update-marker-new">NEW</span></h3>
+<p>推移表の現在の会計期間で、12か月と決算整理の金額がすべて0円の勘定科目を候補にします。科目を削除せず、「使用する」のチェックを外します。</p>
+<ol class="steps"><li>拡張機能の「機能の設定」で、この機能をオンにし、MF画面を再読み込みします（初期状態はオフです）。</li><li>MFの推移表で対象期間を確認し、「各種設定 ＞ 勘定科目」の貸借対照表・損益計算書・製造原価報告書のいずれかを開きます。</li><li>「使っていない科目をオフ」を押し、候補を確認します。残す科目はチェックを外します。</li><li>「最初の1件だけオフにする」を押し、画面上で切り替わったことを確かめます。</li><li>問題がなければ「残りをオフにする」を押し、結果を確認します。</li></ol>
+<div class="note">補助科目のある科目や、すでにオフの科目は対象外です。前の期の仕訳で使っている科目や、月内で相殺されて0円になる科目が候補になる場合があります。候補を必ず確認してください。科目は削除されず、チェックを戻せば再び使用できます。</div>
+</section>
 <!-- END AUTO FEATURE INVENTORY -->
 <h2 id="history">更新情報</h2>
 <p>新しい順に並べています。各バージョンの見出しを押すと開きます。分かりにくい点や不具合、要望は「機能の設定」画面の「ご意見・要望」から送ってください（v4.30.0以降。それ以前は監査画面）。</p>
 <!-- 新しいバージョンは、この直下に追加する -->
+<details class="ver" open id="update-history-20261202"><summary>v4.47.0<small>2026年12月2日・通常版</small></summary><div class="body"><ul>
+<li><a href="#f-corp-tax">法人税等の確定サポート</a>を追加。MJSの年税額から計上後の数字とMFへ入力する仕訳を計算します。MFへの自動登録はしません。</li>
+<li><a href="#f-item-disable">使っていない勘定科目をまとめてオフ</a>を追加。初期状態はオフです。推移表の金額から候補を確認し、最初の1件を確認してから実行できます。</li>
+<li><a href="#f-mjs-print">MJS書式PDF</a>の貸借対照表で「投資その他の資産」、小計、繰越利益剰余金の表示を修正しました。税抜表示の指定をMFが受け付けない場合は、指定を外して再取得します。再取得時の税抜・税込区分は判定できないため、出力内容を確認してください。</li>
+<li><a href="#f-dept-export">部門別推移PDF</a>の取得時に、画面から事業者情報を読めるよう修正しました。</li>
+<li>MFの画面やデータ構造の変更が疑われるエラーでは、画面写しを開発担当へ送る案内を追加しました。</li>
+</ul></div></details>
 <details class="ver" open id="update-history-20261126"><summary>v4.46.1<small>2026年11月26日・通常版の修正</small></summary><div class="body"><ul>
 <li><a href="#f-mjs-print">MJS書式でPDF出力</a>と<a href="#f-trial-print">試算表を一括PDF出力</a>が、新しい残高試算表で使えるようになりました。ボタンは「エクスポート」の左に横並びで表示されます。</li>
 <li><a href="#f-excise-settle">消費税精算</a>で、残高が読み込めない不具合を修正しました。計算方法は従来どおりで、伝票は金額を確認してから手動で保存します。</li>
