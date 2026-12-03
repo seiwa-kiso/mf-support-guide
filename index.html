@@ -111,6 +111,14 @@
 .update-marker-new{background:#ffe8ed;color:#9d1741}
 .update-marker-fix{background:#e8f1ff;color:#1d4e91}
 .guide-sidebar .update-marker{font-size:10px;margin-left:5px}
+
+/* 画像のガイド内拡大表示 */
+.guide-lightbox{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:4vh 4vw;background:rgba(8,14,24,.88)}
+.guide-lightbox.is-open{display:flex}
+.guide-lightbox img{display:block;max-width:92vw;max-height:90vh;width:auto;height:auto;object-fit:contain;background:#fff;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.4);cursor:zoom-out}
+.guide-lightbox-close{position:absolute;top:14px;right:18px;width:44px;height:44px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(20,28,40,.85);color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.guide-lightbox-caption{position:absolute;left:4vw;right:4vw;bottom:10px;text-align:center;color:#fff;font-size:.9rem;text-shadow:0 1px 4px #000;pointer-events:none}
+@media(max-width:700px){.guide-lightbox{padding:3vh 3vw}.guide-lightbox img{max-width:94vw;max-height:88vh}.guide-lightbox-caption{bottom:4px;font-size:.78rem}}
 </style>
 </head>
 <body>
@@ -1215,6 +1223,6 @@ var scheduled=false;function update(){scheduled=false;var selected='';for(var i=
 window.addEventListener('scroll',function(){if(!scheduled){scheduled=true;window.requestAnimationFrame(update);}},{passive:true});
 window.addEventListener('hashchange',function(){mark(location.hash.slice(1));});
 mark(location.hash.slice(1));
-})();</script></body>
+})();</script><script id="mf-guide-image-lightbox">(function(){var box=document.createElement('div');box.className='guide-lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','画像の拡大表示');box.innerHTML='<button type="button" class="guide-lightbox-close" aria-label="閉じる">×</button><img alt=""><div class="guide-lightbox-caption"></div>';document.body.appendChild(box);var image=box.querySelector('img'),caption=box.querySelector('.guide-lightbox-caption'),close=box.querySelector('button'),lastFocus=null;function hide(){box.classList.remove('is-open');document.body.style.overflow='';image.removeAttribute('src');if(lastFocus)lastFocus.focus();}function show(link,thumb){lastFocus=link;image.src=thumb.currentSrc||thumb.src;image.alt=thumb.alt||'';caption.textContent=thumb.alt||'画像';box.classList.add('is-open');document.body.style.overflow='hidden';close.focus();}document.addEventListener('click',function(e){var link=e.target.closest('a');if(!link)return;var thumb=link.querySelector('img');if(!thumb)return;e.preventDefault();show(link,thumb);});close.addEventListener('click',hide);box.addEventListener('click',function(e){if(e.target===box)hide();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('is-open'))hide();});})();</script></body>
 </html>
 
