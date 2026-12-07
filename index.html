@@ -127,7 +127,7 @@
 <span class="badge">非公式・公開ガイド</span>
 <h1>MF業務サポート 導入・更新ガイド</h1>
 <p>MoneyForwardクラウド会計などの業務を助ける Chrome 拡張機能の、導入・更新方法と更新情報です。</p>
-<p>通常版：<strong>v4.65.0</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
+<p>通常版：<strong>v4.66.0</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
 </div>
 </header>
 <nav class="toc"><div class="wrap">
@@ -206,12 +206,12 @@
 </ul></div>
 </nav></details></aside>
 <main class="wrap">
-<section class="box" id="update-20261203" aria-labelledby="update-20261203-title"><h3 id="update-20261203-title">通常版 v4.65.0 の更新（2026年12月6日）</h3><p>振替伝票入力の金額補助、推移表の表示修正、MJS書式PDFの製造原価報告書出力、TaxSysの保存エラー案内を更新しました。</p><p><a href="#update-history-v4650">今回の更新内容</a> ／ <a href="https://drive.google.com/file/d/1NQB--xM34EHJY5HsrajXSkYrQU-lZxZ9/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.65.0 配布ZIP</a> ／ <a href="#guide">導入・更新方法</a></p></section>
+<section class="box" id="update-20261207" aria-labelledby="update-20261207-title"><h3 id="update-20261207-title">通常版 v4.66.0 の更新（2026年12月7日）</h3><p>振替伝票の複製でタグ・メモを写さない設定を追加し、TaxSysの画面内移動と知らせの表示を修正しました。</p><p><a href="#update-history-v4660">今回の更新内容</a> ／ <a href="https://drive.google.com/file/d/1IZWNTmwGcsUMc4xyP_vz13oJO3EV3a5Z/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.66.0 配布ZIP</a> ／ <a href="#guide">導入・更新方法</a></p></section>
 <h2 id="list">できること</h2>
 <div class="fgrid">
 <a class="fcard" href="#f-line-edit"><span class="ico">✏️</span><h3>仕訳帳 明細の一括修正</h3><p>選んだ明細行だけ、科目・部門・税区分・摘要をまとめて修正します。</p></a>
 <a class="fcard" href="#f-subitem"><span class="ico">➕</span><h3>補助科目クイック追加</h3><p>画面を離れずに、補助科目をすばやく追加します。</p></a>
-<a class="fcard" href="#f-journal-tools"><span class="ico">⇄</span><h3>振替伝票の複製・金額補助</h3><p>仕訳のまとめて複製、金額のクリア、借貸の反対側へのコピーを補助します。</p></a>
+<a class="fcard" href="#f-journal-tools"><span class="ico">⇄</span><h3>振替伝票の複製・金額補助</h3><p>タグ・メモを写さない複製、仕訳のまとめて複製、金額のクリア、借貸の反対側へのコピーを補助します。</p></a>
 <a class="fcard" href="#f-dict"><span class="ico">📖</span><h3>摘要辞書</h3><p>短縮語から、登録済みの摘要を入力します。</p></a>
 <a class="fcard" href="#f-rule"><span class="ico">⚙️</span><h3>自動仕訳ルールの登録補助 </h3><p>連携サービスの明細から、ルール新規作成画面を開きます。</p></a>
 <a class="fcard" href="#f-rule-keep"><span class="ico">🛡️</span><h3>ルール更新なしで明細を登録 </h3><p>ルール適用済みの明細で、更新を伴わない詳細登録へ進めます。</p></a>
@@ -263,7 +263,7 @@
 <a class="fcard" href="#f-rule-doctor"><span class="ico">🩺</span><h3>自動仕訳ルール健康診断</h3><p>当たりにくいルールや重複候補を一覧で確認します。</p></a></div>
 <!-- ============ 導入・更新方法 ============ -->
 <h2 id="guide">導入・更新方法</h2>
-<p><strong>現在配布中（v4.65.0）：</strong><a href="https://drive.google.com/file/d/1_eCVxe6cytNrd85M88arAeKbmNKFSTwe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版の初回導入・更新共通ZIPをダウンロード（Drive）</a></p>
+<p><strong>現在配布中（v4.66.0）：</strong><a href="https://drive.google.com/file/d/1IZWNTmwGcsUMc4xyP_vz13oJO3EV3a5Z/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版の初回導入・更新共通ZIPをダウンロード（Drive）</a></p>
 <p>配布ZIPは初回導入・2回目以降の更新で共通です。初めて使う方は「① 初めて導入する」、すでに使っている方は「② 2回目以降の更新」へ進んでください。</p>
 <p>Chatworkの配布案内のリンク、またはGoogleドライブの配布フォルダから最新版ZIPをダウンロードします。Googleドライブ上で「コピーを作成」する必要はありません。</p>
 <details class="ver" open id="guide-first-install">
@@ -288,9 +288,9 @@
 <ol class="steps">
 <li><strong>配布案内から最新版ZIPをダウンロードする。</strong>Chatworkの配布案内にあるダウンロードリンク、または<a href="https://drive.google.com/drive/folders/1ReYhdObfsJOnxgKJ4Q_li9oy1NdMFmNa" target="_blank" rel="noopener noreferrer">Googleドライブの配布フォルダ</a>を開き、最新版の <code>MF業務サポート_v○.○.○_初回導入・更新共通.zip</code> をPCに保存します。</li>
 <li><strong>ZIPを開いて「すべて展開」を押す。</strong>ダウンロードしたZIPを開き、エクスプローラー上部の「すべて展開」を押します。展開後、ZIPの中にあったバージョン付きフォルダが作られます。ZIPのままではChromeに読み込めません。</li>
-<li><strong>デスクトップなどへ展開する。</strong>展開先の「参照」から保存場所を選び、「フォルダーの選択」→「展開」を押します。展開後にできる <code>MF業務サポート_v4.65.0</code> フォルダを開かずに選択します。中に <code>manifest.json</code> が直接入っているこのフォルダが読み込み対象です。導入後は、削除・移動・名前変更しないでください。</li>
+<li><strong>デスクトップなどへ展開する。</strong>展開先の「参照」から保存場所を選び、「フォルダーの選択」→「展開」を押します。展開後にできる <code>MF業務サポート_v4.66.0</code> フォルダを開かずに選択します。中に <code>manifest.json</code> が直接入っているこのフォルダが読み込み対象です。導入後は、削除・移動・名前変更しないでください。</li>
 <li><strong>Chromeの拡張機能管理画面を開く。</strong>Chrome右上の拡張機能アイコン（パズルの形）から「拡張機能を管理」を押します。アドレスバーに <code>chrome://extensions/</code> と入力しても開けます。右上の「デベロッパー モード」をオンにします（動画では、すでにオンになっています）。</li>
-<li><strong>バージョン付きフォルダを読み込む。</strong>「パッケージ化されていない拡張機能を読み込む」を押し、展開してできた <code>MF業務サポート_v4.65.0</code> フォルダを選んで「フォルダーの選択」を押します。<code>manifest.json</code> が直接入っているこのフォルダを選び、ZIPやZIPの外側のフォルダは選びません。</li>
+<li><strong>バージョン付きフォルダを読み込む。</strong>「パッケージ化されていない拡張機能を読み込む」を押し、展開してできた <code>MF業務サポート_v4.66.0</code> フォルダを選んで「フォルダーの選択」を押します。<code>manifest.json</code> が直接入っているこのフォルダを選び、ZIPやZIPの外側のフォルダは選びません。</li>
 <li><strong>登録とバージョンを確認する。</strong>一覧に「MF業務サポート」が表示されたら、「詳細」でバージョンと「ソース」の「ロード元」を確認します。MoneyForwardを開いている場合は、その画面も再読み込みしてください。</li>
 </ol>
 </div>
@@ -317,9 +317,9 @@
 </div>
 <h4>動画の操作手順</h4>
 <ol class="steps">
-<li><strong>最新版ZIPをダウンロードして展開する。</strong>Chatworkの配布案内、または<a href="https://drive.google.com/drive/folders/1ReYhdObfsJOnxgKJ4Q_li9oy1NdMFmNa" target="_blank" rel="noopener noreferrer">Googleドライブの配布フォルダ</a>から最新版の共通ZIPをダウンロードします。ZIPを開いて「すべて展開」を押し、展開後にできる <code>MF業務サポート_v4.65.0</code> フォルダを開きます。</li>
+<li><strong>最新版ZIPをダウンロードして展開する。</strong>Chatworkの配布案内、または<a href="https://drive.google.com/drive/folders/1ReYhdObfsJOnxgKJ4Q_li9oy1NdMFmNa" target="_blank" rel="noopener noreferrer">Googleドライブの配布フォルダ</a>から最新版の共通ZIPをダウンロードします。ZIPを開いて「すべて展開」を押し、展開後にできる <code>MF業務サポート_v4.66.0</code> フォルダを開きます。</li>
 <li><strong>現在使用中のフォルダを確認する。</strong>Chrome右上の拡張機能アイコンから「拡張機能を管理」を開き、「MF業務サポート」の「詳細」を押します。下へスクロールして「ソース」の「ロード元」を押すと、使用中のフォルダを開けます。上書き前に、そのフォルダ全体を別の場所へコピーしてバックアップしてください（バックアップ操作は動画には含まれていません）。</li>
-<li><strong>最新版の「中身」をすべてコピーする。</strong>今回展開した <code>MF業務サポート_v4.65.0</code> フォルダを開き、<code>manifest.json</code> や各ファイル・サブフォルダをすべて選んでコピーします。ZIPから展開したバージョン付きフォルダごと、使用中のフォルダへ入れる操作ではありません。</li>
+<li><strong>最新版の「中身」をすべてコピーする。</strong>今回展開した <code>MF業務サポート_v4.66.0</code> フォルダを開き、<code>manifest.json</code> や各ファイル・サブフォルダをすべて選んでコピーします。ZIPから展開したバージョン付きフォルダごと、使用中のフォルダへ入れる操作ではありません。</li>
 <li><strong>使用中のフォルダへ貼り付けて置き換える。</strong>手順2で確認した使用中のフォルダへ貼り付けます。「同じ名前のファイルがあります」と表示されたら「ファイルを置き換える」を選びます。使用中のフォルダ自体は削除・移動・名前変更しないでください。</li>
 <li><strong>Chromeで拡張機能を再読み込みする。</strong>拡張機能の管理画面へ戻り、更新した「MF業務サポート」の再読み込みボタン（丸い矢印）を押します。「詳細」を開いている場合は、左上の戻る矢印で一覧へ戻れます。</li>
 <li><strong>バージョンを確認し、MoneyForwardも再読み込みする。</strong>「MF業務サポート」の表示バージョンを配布ZIPと照合します。開いているMoneyForwardの画面も再読み込みして完了です（MoneyForward画面の再読み込みは動画には含まれていません）。</li>
@@ -333,7 +333,7 @@
 <h3>うまく導入・更新できない場合</h3>
 <ol class="steps">
 <li>ZIPを「すべて展開」しているか確認します。</li>
-<li>初回導入では、展開後にできた <code>MF業務サポート_v4.65.0</code> フォルダを選んでいるか確認します（その中に <code>manifest.json</code> が直接入っています）。</li>
+<li>初回導入では、展開後にできた <code>MF業務サポート_v4.66.0</code> フォルダを選んでいるか確認します（その中に <code>manifest.json</code> が直接入っています）。</li>
 <li>更新では、「ロード元」で確認した使用中のフォルダへ、最新版の中身を上書きしているか確認します。</li>
 <li>Chromeで拡張機能を再読み込みし、MoneyForwardの画面も再読み込みしているか確認します。</li>
 </ol>
@@ -381,11 +381,12 @@
 <section class="feature" id="f-journal-tools">
 <h3>振替伝票の複製・金額補助</h3>
 <p>振替伝票入力で、選んだ仕訳をまとめて入力欄へ複製したり、入力中の金額だけを空にしたり、借方・貸方の金額を反対側へコピーしたりできます。</p>
+<h4>タグ・メモなしで複製 <span class="update-marker update-marker-new">NEW</span></h4><p>「選んだ仕訳をまとめて複製」の横にある「タグ・メモなしで複製」にチェックすると、まとめて複製とMFの「⋮ → 複製」のどちらでも、タグとメモを空欄にします。仕訳のほかの内容は複製されます。設定は次回も保持され、初期状態はオフです。</p><ol class="steps"><li>複製前にチェックを付けます（通常どおりタグ・メモも複製するときは外します）。</li><li>まとめて複製、またはMFの「⋮ → 複製」を実行します。</li><li>入力内容を確認し、必要なら修正してから登録します。</li></ol><div class="note">仕訳は自動登録されません。タグとメモ以外の内容を確認してから、必要な場合にMFの「登録」を押してください。</div>
 <h4>仕訳をまとめて複製</h4>
 <ol class="steps"><li>振替伝票入力の一覧で、複製する仕訳にチェックを付けます。</li><li>「選んだ仕訳をまとめて複製」を押します。</li><li>上部の入力欄に入った仕訳を確認し、必要な内容を直します。</li><li>登録する場合は、内容を確認してからMFの「登録」を押します。</li></ol>
 <div class="note">選択した仕訳を入力欄に写す機能です。自動登録はしません。日付などが異なる仕訳を選んだ場合は、入力欄に使われる内容を確認してください。</div>
 <h4>金額だけクリア</h4><p>入力欄の「登録」の右にある「金額だけクリア」を押すと、入力中の金額だけを空にします。勘定科目や税区分などは残り、最初の金額欄へカーソルが移ります。</p>
-<h4>金額を反対側へコピー <span class="update-marker update-marker-new">NEW</span></h4>
+<h4>金額を反対側へコピー</h4>
 <p>「金額を反対側へコピー」を押すと、各行で借方・貸方のどちらか片方にだけ入っている金額を、空欄の反対側へ同額で入力します。両側に金額がある行は変えません。</p>
 <div class="note">いずれの操作も仕訳の登録はしません。画面の金額を確認してから、必要な場合に利用者が「登録」を押してください。</div>
 </section>
@@ -706,7 +707,7 @@
 <button type="button" data-seek="10" title="対象の機能を探す">2 対象の機能を探す</button>
 <button type="button" data-seek="20" title="設定をオン・オフする">3 設定をオン・オフする</button>
 <button type="button" data-seek="30" title="設定後の表示を確認する">4 設定後の表示を確認する</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>拡張機能の設定を開く</li><li>対象の機能を探す</li><li>設定をオン・オフする</li><li>設定後の表示を確認する</li></ol></div></section>
-<section class="feature" id="f-taxsys-expand"><h3>TaxSys 仕訳の横幅調整</h3><p>TaxSysの「OCR出力結果」で、開いた仕訳の表を画面幅に収めます。仕訳内容は変更しません。</p><ol class="steps"><li>機能の設定から「TaxSys 仕訳の横幅調整」をオンにします。初期はオフです。</li><li>TaxSys側で仕訳を開きます。表の幅を整え、コード列・空の部門列を隠します。</li><li>必要に応じて「ルール適用済を薄くする」を使います。</li><li>「突合先証憑で絞る」を押すたびに、「なしだけ」→「ありだけ」→「絞らない」と切り替えます。条件に合わない行は消さずに薄く表示します。</li></ol><div class="note">一括開閉はTaxSys本体をご利用ください。v4.63.0で突合先証憑の有無で確認しやすくする表示切替を追加しました。</div></section>
+<section class="feature" id="f-taxsys-expand"><h3>TaxSys 仕訳の横幅調整 <span class="update-marker update-marker-fix">修正</span></h3><p>TaxSysの「OCR出力結果」で、開いた仕訳の表を画面幅に収めます。仕訳内容は変更しません。</p><ol class="steps"><li>機能の設定から「TaxSys 仕訳の横幅調整」をオンにします。初期はオフです。</li><li>TaxSys側で仕訳を開きます。表の幅を整え、コード列・空の部門列を隠します。</li><li>必要に応じて「ルール適用済を薄くする」を使います。</li><li>「突合先証憑で絞る」を押すたびに、「なしだけ」→「ありだけ」→「絞らない」と切り替えます。条件に合わない行は消さずに薄く表示します。</li></ol><div class="note">一括開閉はTaxSys本体をご利用ください。v4.63.0で突合先証憑の有無で確認しやすくする表示切替を追加しました。TaxSysは画面内の移動ではページを読み直さないため、OCR画面に移動した際に機能が出ないことがありました。現在の画面URLを確認するよう修正しました。</div></section>
 
 <section class="feature" id="f-taxsys-assist">
 <h3>TaxSys 仕訳ルールを過去の元帳から入力 <span class="update-marker update-marker-fix">修正</span></h3>
@@ -722,7 +723,7 @@
 <li>内容を確かめてから、利用者がTaxSysの「保存」を押します。</li>
 </ol>
 <div class="note"><ul><li>v4.65.0では、CSV保存に失敗した理由を表示するよう修正しました。拡張機能を更新した後に古いTaxSysタブで読み込んだ場合は、タブを再読み込み（F5）してから再度お試しください。保存容量の上限に達した場合も、件数を減らして読み込む案内を確認してください。</li>
-<li>読み込んだCSVはこのパソコンのChromeに、顧問先・タブごとに保存します。外部へ自動送信しません。別の口座では、その口座のCSVを読み込んでください。</li>
+<li>v4.66.0では、長い知らせがTaxSysのお知らせ欄に重ならないよう、見出し横の空き幅に合わせて表示幅・位置を調整しました。狭い画面では、ボタンの下に白地・枠付きの札として表示します。</li><li>読み込んだCSVはこのパソコンのChromeに、顧問先・タブごとに保存します。外部へ自動送信しません。別の口座では、その口座のCSVを読み込んでください。</li>
 <li>相手を1つに決められない「諸口」の行は候補から除きます。CSVに情報がない項目は、現在の値が残るため、必ず確認してください。</li>
 <li>古い形式でCSVを取り込んでいる場合は、更新後に「元帳CSVを読み込む」で読み込み直してください。</li>
 <li>補助科目・部門は略称に似た候補を選ぶ場合があります。名前合わせの最終修正はのため、別の候補が選ばれていないか確認してください。</li>
@@ -827,6 +828,11 @@
 <h2 id="history">更新情報</h2>
 <p>新しい順に並べています。各バージョンの見出しを押すと開きます。分かりにくい点や不具合、要望は「機能の設定」画面の「ご意見・要望」から送ってください（v4.30.0以降。それ以前は監査画面）。</p>
 <!-- 新しいバージョンは、この直下に追加する -->
+<details class="ver" open id="update-history-v4660"><summary>v4.66.0<small>2026年12月7日・通常版</small></summary><div class="body"><ul>
+<li><a href="#f-journal-tools">タグ・メモなしで複製</a>を追加。「選んだ仕訳をまとめて複製」の横のチェックを付けると、まとめて複製とMFの「⋮ → 複製」でタグとメモを写しません。チェックは次回も保持され、初期状態はオフです。仕訳は自動登録しません。</li>
+<li><a href="#f-taxsys-expand">TaxSysのOCR画面切替</a>を修正しました。TaxSysはページを再読み込みせず画面を切り替えるため、OCR以外の画面で機能の見張りが始まらず、画面内移動後にボタンが出ないことがありました。どの画面でも見張りを始め、現在のURLがOCR画面のときに動作するようにしました。</li>
+<li><a href="#f-taxsys-assist">TaxSysのお知らせ表示</a>を修正しました。長い知らせがオレンジのお知らせ欄に重なるため、見出し横の空き幅に合わせて表示を調整し、狭い画面では白地・枠付きの札で表示します。</li>
+</ul><p>配布ZIP：<a href="https://drive.google.com/file/d/1IZWNTmwGcsUMc4xyP_vz13oJO3EV3a5Z/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.66.0（初回導入・更新共通）</a></p><p>実機確認：新しい複製設定は、まとめて複製とMF標準の複製で確認済みです。v4.65.0の7項目も実機確認済みです。TaxSysの保存容量上限に達した場合の案内だけは、他の保存データへの影響を避けて実機確認していません（自動テストでは確認済みです）。</p></div></details>
 <details class="ver" open id="update-history-v4650"><summary>v4.65.0<small>2026年12月6日・通常版</small></summary><div class="body"><ul>
 <li><a href="#f-journal-tools">金額を反対側へコピー</a>を追加。行の借方・貸方の片方だけに入った金額を、空いている側へ同額で入力します。仕訳は登録しません。</li>
 <li><a href="#f-ledger">推移表・残高試算表の元帳横開き</a>で、新しい画面の集計行を見分けられるよう修正しました。画面の目印が変わり、日別残高が表示されない場合があったためです。</li>
