@@ -127,7 +127,7 @@
 <span class="badge">非公式・公開ガイド</span>
 <h1>MF業務サポート 導入・更新ガイド</h1>
 <p>MoneyForwardクラウド会計などの業務を助ける Chrome 拡張機能の、導入・更新方法と更新情報です。</p>
-<p>通常版：<strong>v4.59.0</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
+<p>通常版：<strong>v4.65.0</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
 </div>
 </header>
 <nav class="toc"><div class="wrap">
@@ -140,10 +140,11 @@
 <a href="plus.html">Plus専用ガイド</a>
 </div></nav>
 <div class="guide-layout">
-<aside class="guide-sidebar" aria-label="機能一覧"><details id="sidebar-disclosure" open><summary>機能一覧 <span>50</span></summary><nav class="sidebar-content" aria-label="機能別の操作ガイド"><a class="sidebar-overview" href="#list">すべての機能を見る</a>
-<div class="sidebar-group"><h2>入力・修正<span>8</span></h2><ul>
+<aside class="guide-sidebar" aria-label="機能一覧"><details id="sidebar-disclosure" open><summary>機能一覧 <span>51</span></summary><nav class="sidebar-content" aria-label="機能別の操作ガイド"><a class="sidebar-overview" href="#list">すべての機能を見る</a>
+<div class="sidebar-group"><h2>入力・修正<span>9</span></h2><ul>
 <li><a href="#f-line-edit" data-feature-link>仕訳帳 明細の一括修正</a></li>
 <li><a href="#f-subitem" data-feature-link>補助科目クイック追加</a></li>
+<li><a href="#f-journal-tools" data-feature-link>振替伝票の複製・金額補助</a></li>
 <li><a href="#f-dict" data-feature-link>摘要辞書</a></li>
 <li><a href="#f-rule" data-feature-link>自動仕訳ルールの登録補助</a></li>
 <li><a href="#f-rule-keep" data-feature-link>ルール更新なしで明細を登録</a></li>
@@ -187,8 +188,8 @@
 <li><a href="#f-home" data-feature-link>ホームの連携サービス表示</a></li>
 <li><a href="#f-grab-scroll" data-feature-link>画面を掴んでスクロール</a></li>
 <li><a href="#f-tb-yoy" data-feature-link>残高試算表の前年同期比</a></li>
-<li><a href="#f-trend3" data-feature-link>3期比較グラフ<span class="update-marker update-marker-fix">修正</span></a></li>
-<li><a href="#f-prior-fill" data-feature-link>決算期変更の前期補完<span class="update-marker update-marker-new">NEW</span></a></li>
+<li><a href="#f-trend3" data-feature-link>3期比較グラフ</a></li>
+<li><a href="#f-prior-fill" data-feature-link>決算期変更の前期補完</a></li>
 </ul></div>
 <div class="sidebar-group"><h2>その他・設定<span>11</span></h2><ul>
 <li><a href="#f-box" data-feature-link>クラウドBox 取引日の一括編集</a></li>
@@ -205,11 +206,12 @@
 </ul></div>
 </nav></details></aside>
 <main class="wrap">
-<section class="box" id="update-20261203" aria-labelledby="update-20261203-title"><h3 id="update-20261203-title">通常版 v4.59.0 の更新（2026年12月3日）</h3><p>決算期を変更した事業所向けに、前期比較の補完を追加し、3期比較グラフで前年・前々年の同じ月を比較できるようにしました。</p><p><a href="#update-history-v4590">今回の更新内容</a> ／ <a href="https://drive.google.com/file/d/1_eCVxe6cytNrd85M88arAeKbmNKFSTwe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.59.0 配布ZIP</a> ／ <a href="#guide">導入・更新方法</a></p></section>
+<section class="box" id="update-20261203" aria-labelledby="update-20261203-title"><h3 id="update-20261203-title">通常版 v4.59.0 の更新（2026年12月3日）</h3><p>決算期を変更した事業所向けに、前期比較の補完を追加し、3期比較グラフで前年・前々年の同じ月を比較できるようにしました。</p><p><a href="#update-history-v4590">今回の更新内容</a> ／ <a href="https://drive.google.com/file/d/1NQB--xM34EHJY5HsrajXSkYrQU-lZxZ9/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.59.0 配布ZIP</a> ／ <a href="#guide">導入・更新方法</a></p></section>
 <h2 id="list">できること</h2>
 <div class="fgrid">
 <a class="fcard" href="#f-line-edit"><span class="ico">✏️</span><h3>仕訳帳 明細の一括修正</h3><p>選んだ明細行だけ、科目・部門・税区分・摘要をまとめて修正します。</p></a>
 <a class="fcard" href="#f-subitem"><span class="ico">➕</span><h3>補助科目クイック追加</h3><p>画面を離れずに、補助科目をすばやく追加します。</p></a>
+<a class="fcard" href="#f-journal-tools"><span class="ico">⇄</span><h3>振替伝票の複製・金額補助</h3><p>仕訳のまとめて複製、金額のクリア、借貸の反対側へのコピーを補助します。</p></a>
 <a class="fcard" href="#f-dict"><span class="ico">📖</span><h3>摘要辞書</h3><p>短縮語から、登録済みの摘要を入力します。</p></a>
 <a class="fcard" href="#f-rule"><span class="ico">⚙️</span><h3>自動仕訳ルールの登録補助 </h3><p>連携サービスの明細から、ルール新規作成画面を開きます。</p></a>
 <a class="fcard" href="#f-rule-keep"><span class="ico">🛡️</span><h3>ルール更新なしで明細を登録 </h3><p>ルール適用済みの明細で、更新を伴わない詳細登録へ進めます。</p></a>
@@ -242,7 +244,7 @@
 <a class="fcard" href="#f-home"><span class="ico">🏠</span><h3>ホームの連携サービス表示</h3><p>連携サービスの一覧を、画面の幅に合わせて広げます。</p></a>
 <a class="fcard" href="#f-box"><span class="ico">📁</span><h3>クラウドBox 取引日の一括編集</h3><p>複数ファイルの取引日を、まとめて変更します。</p></a>
 <a class="fcard" href="#f-calendar"><span class="ico">📆</span><h3>日付カレンダーの土日祝表示</h3><p>請求書・見積書・納品書・領収書の日付選択を補助します。</p></a>
-<a class="fcard" href="#f-invoice"><span class="ico">📨</span><h3>クラウド請求書の操作補助</h3><p>請求書の切り替え、保存、メール除外、消費税欄の一括設定、添付を補助します。</p></a>
+<a class="fcard" href="#f-invoice"><span class="ico">📨</span><h3>クラウド請求書の操作補助</h3><p>請求書の切り替え、保存、メール除外、送付先未登録の絞り込み、送付先順の確認、添付を補助します。</p></a>
 <a class="fcard" href="#f-settings"><span class="ico">🔧</span><h3>機能の設定</h3><p>使う機能だけを選べます。</p></a>
 <a class="fcard" href="#f-taxsys-expand"><span class="ico">📂</span><h3>TaxSys 仕訳の横幅調整</h3><p>開いた仕訳の表を画面幅に収めます。初期設定はオフです。</p></a>
 <a class="fcard" href="#f-taxsys-assist"><span class="ico">🧩</span><h3>TaxSys 過去仕訳からルール入力 </h3><p>CSVから過去の仕訳を選び、ルールの入力を補助します。初期設定はオフです。</p></a>
@@ -253,15 +255,15 @@
 <a class="fcard" href="#f-calc-input"><span class="ico">🧮</span><h3>金額欄の電卓</h3><p>仕訳入力の金額欄で式を計算し、結果を入力できます。</p></a>
 <a class="fcard" href="#f-menu-newtab"><span class="ico">↗️</span><h3>メニューを新しいタブで開く</h3><p>元の画面を残したまま、メニューやパンくずから移動します。</p></a>
 <a class="fcard" href="#f-tb-yoy"><span class="ico">📊</span><h3>試算表の前年同期比</h3><p>前年同期・増減額・増減率の列を追加して確認します。</p></a>
-<a class="fcard" href="#f-trend3"><span class="ico">📈</span><h3>3期比較グラフ<span class="update-marker update-marker-fix">修正</span></h3><p>月次推移をグラフで比較します。決算期を変更した場合も前年・前々年の同じ月を比べられます。</p></a>
-<a class="fcard" href="#f-prior-fill"><span class="ico">📊</span><h3>決算期変更の前期補完<span class="update-marker update-marker-new">NEW</span></h3><p>短い前期に含まれない前年同月の数字を、前々期から取り込みます。</p></a>
+<a class="fcard" href="#f-trend3"><span class="ico">📈</span><h3>3期比較グラフ</h3><p>月次推移をグラフで比較します。決算期を変更した場合も前年・前々年の同じ月を比べられます。</p></a>
+<a class="fcard" href="#f-prior-fill"><span class="ico">📊</span><h3>決算期変更の前期補完</h3><p>短い前期に含まれない前年同月の数字を、前々期から取り込みます。</p></a>
 <a class="fcard" href="#f-closing-compare"><span class="ico">🧾</span><h3>決算整理の前年比較</h3><p>決算整理仕訳を比べ、科目や摘要の確認を補助します。</p></a>
 <a class="fcard" href="#f-voucher-check"><span class="ico">📎</span><h3>証憑なしの確認</h3><p>証憑リンクも考慮して候補を抽出し、質問文の下書きを作ります。</p></a>
 <a class="fcard" href="#f-book-check"><span class="ico">☑️</span><h3>帳簿チェック</h3><p>推移表や仕訳を複数の確認項目に沿って表示します。</p></a>
 <a class="fcard" href="#f-rule-doctor"><span class="ico">🩺</span><h3>自動仕訳ルール健康診断</h3><p>当たりにくいルールや重複候補を一覧で確認します。</p></a></div>
 <!-- ============ 導入・更新方法 ============ -->
 <h2 id="guide">導入・更新方法</h2>
-<p><strong>現在配布中（v4.59.0）：</strong><a href="https://drive.google.com/file/d/1_eCVxe6cytNrd85M88arAeKbmNKFSTwe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版の初回導入・更新共通ZIPをダウンロード（Drive）</a></p>
+<p><strong>現在配布中（v4.65.0）：</strong><a href="https://drive.google.com/file/d/1_eCVxe6cytNrd85M88arAeKbmNKFSTwe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版の初回導入・更新共通ZIPをダウンロード（Drive）</a></p>
 <p>配布ZIPは初回導入・2回目以降の更新で共通です。初めて使う方は「① 初めて導入する」、すでに使っている方は「② 2回目以降の更新」へ進んでください。</p>
 <p>Chatworkの配布案内のリンク、またはGoogleドライブの配布フォルダから最新版ZIPをダウンロードします。Googleドライブ上で「コピーを作成」する必要はありません。</p>
 <details class="ver" open id="guide-first-install">
@@ -376,6 +378,18 @@
 <button type="button" data-seek="10" title="補助科目の欄にマウスを乗せる">2 補助科目の欄にマウスを乗せる</button>
 <button type="button" data-seek="20" title="表示された「＋」を押す">3 表示された「＋」を押す</button>
 <button type="button" data-seek="30" title="新しいタブで補助科目追加欄を開く">4 新しいタブで補助科目追加欄を開く</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>振替伝票入力を開く</li><li>補助科目の欄にマウスを乗せる</li><li>表示された「＋」を押す</li><li>新しいタブで補助科目追加欄を開く</li></ol></div></section>
+<section class="feature" id="f-journal-tools">
+<h3>振替伝票の複製・金額補助</h3>
+<p>振替伝票入力で、選んだ仕訳をまとめて入力欄へ複製したり、入力中の金額だけを空にしたり、借方・貸方の金額を反対側へコピーしたりできます。</p>
+<h4>仕訳をまとめて複製</h4>
+<ol class="steps"><li>振替伝票入力の一覧で、複製する仕訳にチェックを付けます。</li><li>「選んだ仕訳をまとめて複製」を押します。</li><li>上部の入力欄に入った仕訳を確認し、必要な内容を直します。</li><li>登録する場合は、内容を確認してからMFの「登録」を押します。</li></ol>
+<div class="note">選択した仕訳を入力欄に写す機能です。自動登録はしません。日付などが異なる仕訳を選んだ場合は、入力欄に使われる内容を確認してください。</div>
+<h4>金額だけクリア</h4><p>入力欄の「登録」の右にある「金額だけクリア」を押すと、入力中の金額だけを空にします。勘定科目や税区分などは残り、最初の金額欄へカーソルが移ります。</p>
+<h4>金額を反対側へコピー <span class="update-marker update-marker-new">NEW</span></h4>
+<p>「金額を反対側へコピー」を押すと、各行で借方・貸方のどちらか片方にだけ入っている金額を、空欄の反対側へ同額で入力します。両側に金額がある行は変えません。</p>
+<div class="note">いずれの操作も仕訳の登録はしません。画面の金額を確認してから、必要な場合に利用者が「登録」を押してください。</div>
+</section>
+
 <section class="feature" id="f-dict">
 <h3>摘要辞書</h3>
 <dl><dt>対象画面</dt><dd>振替伝票入力・総勘定元帳の編集</dd><dt>操作方法</dt><dd>拡張機能アイコンから短縮語と摘要を登録 → 摘要欄に短縮語を入力 → 候補を選んでEnter</dd></dl>
@@ -571,7 +585,7 @@
 <p class="note">新しい推移表からは、MJSに近い書式で生成した推移表PDFを結合します。他の帳票と同じく期間・金額は出力後に確認してください。</p>
 </section>
 <section class="feature" id="f-mjs-print">
-<h3>試算表のMJS書式PDF出力 </h3>
+<h3>試算表のMJS書式PDF出力 <span class="update-marker update-marker-fix">修正</span></h3>
 <p>クラウド会計で、残高試算表・前期比較・推移表・科目別補助残高をMJSに近い書式でA4横のPDFに出力します。残高試算表では、貸借対照表と損益計算書を左右に並べます。</p>
 <ol class="steps">
 <li>「会計帳簿」から「残高試算表」「前期比較」「推移表」のいずれかを開きます。</li>
@@ -580,7 +594,7 @@
 <li>「PDFを作成」を押し、保存したPDFを開きます。完了表示に取得できなかった帳票が出たときは、必要な帳票がそろっているか確認してください。</li>
 </ol>
 <div class="note">残高試算表は前月・当月の残高がともに0の科目、科目別補助残高は当月残高が0の補助科目を一部省きます。決算月の推移表で決算整理を含める場合は、最終月と当月迄累計の金額をMF画面と照合してください。印刷はA4横・実際のサイズで行います。既存の「試算表を一括PDF出力」も引き続き使えます。</div>
-<p class="note">新しい推移表と残高試算表に対応しています。残高試算表は単月／累計を選択でき、推移表は月別の表を出力します。</p>
+<p class="note">新しい推移表と残高試算表に対応しています。残高試算表は単月／累計を選択でき、推移表は月別の表を出力します。v4.65.0では推移表に月次推移製造原価報告書を追加しました（取得できない事業所では出力しません）。前期比較で前々期の数字を補ったときに付けていたPDF欄外注記は削除し、画面上の案内は残しています。</p><div class="note">推移表の製造原価報告書が出ていなかった原因は、取得先のMF APIが未確認として空データ扱いになっていたことです。今回追加した帳票のPDF出力と数値は実画面で確認してください。</div>
 </section>
 <section class="feature" id="f-compare-month">
 <h3>前期比較の単月・累計表示</h3>
@@ -597,9 +611,9 @@
 <div class="note"><p>対象は現在のページに表示されているファイル（最大50件）のチェック分です。ページをまたいだ一括選択はできません。フォルダ選択をキャンセルすると中止します。Chromeが保存先を選べないと案内した場合は、ダウンロード等の中に新しいフォルダを作り、それを選んでください。フォルダ選択に対応していないブラウザでは通常の個別ダウンロードになります。保存に失敗したファイルがあれば結果に表示されます。操作動画は準備中です。</p></div>
 </section>
 <section class="feature" id="f-ledger">
-<h3>元帳の横開き表示</h3>
+<h3>元帳の横開き表示 <span class="update-marker update-marker-fix">修正</span></h3>
 <dl><dt>対象画面</dt><dd>会計帳簿 ＞ 推移表／残高試算表</dd><dt>操作方法</dt><dd>金額をクリック。Ctrl（またはShift・中）クリックで別タブ</dd></dl>
-<p>日付・科目・補助科目・摘要・借方・貸方・残高を表示します。現金・預金は、日別の入金合計／出金合計／残高も出ます。設定からオフにできます。</p>
+<p>日付・科目・補助科目・摘要・借方・貸方・残高を表示します。現金・預金は、日別の入金合計／出金合計／残高も出ます。設定からオフにできます。</p><div class="note">v4.65.0で、新しい推移表・残高試算表の集計行を認識するよう修正しました。従来の行の目印だけを探していたため、日別残高が表示されない場合がありました。新しい画面での表示確認は必要です。</div>
 
 <div class="tutorial-wrap" data-tutorial="f-ledger"><h4>実際の操作動画</h4><video controls playsinline preload="metadata" aria-label="元帳の横開き表示の操作動画"><source src="videos/%E5%85%83%E5%B8%B3%E3%81%AE%E6%A8%AA%E9%96%8B%E3%81%8D%E8%A1%A8%E7%A4%BA.mp4" type="video/mp4">動画を再生できない場合は<a href="videos/%E5%85%83%E5%B8%B3%E3%81%AE%E6%A8%AA%E9%96%8B%E3%81%8D%E8%A1%A8%E7%A4%BA.mp4">動画を開く</a>。</video><p class="tutorial-hint">再生・一時停止・早送り・巻き戻しができます。場面移動は動画を4分割した暫定位置です。</p><div class="tutorial-jumps" aria-label="操作場面への移動"><button type="button" data-seek="0" title="推移表または残高試算表を開く">1 推移表または残高試算表を開く</button>
 <button type="button" data-seek="10" title="確認したい金額をクリックする">2 確認したい金額をクリックする</button>
@@ -619,9 +633,9 @@
 <p class="tutorial-hint">総勘定元帳・補助元帳での表示・開閉・一括開閉、内訳の金額のドラッグと、件数の多い元帳での速さは開発者が実機確認済み（2026年10月20日）。</p>
 </section>
 <section class="feature" id="f-ratio">
-<h3>対売上高比率の表示</h3>
+<h3>対売上高比率の表示 <span class="update-marker update-marker-fix">修正</span></h3>
 <dl><dt>対象画面</dt><dd>会計帳簿 ＞ 推移表</dd><dt>操作方法</dt><dd>「売上高比率で表示」ボタンで切り替え</dd></dl>
-<p>人件費率や広告宣伝費率の月ごとの変化を確認できます。売上高合計を取得できない場合、ボタンは出ません。</p>
+<p>人件費率や広告宣伝費率などを売上高に対する比率で確認できます。損益計算書に加え、推移表の製造原価報告書タブでも切り替えられるように修正しました。売上高合計を取得できない場合、ボタンは出ません。</p><div class="note">新しい推移表の表構造変更に合わせた対応です。製造原価報告書でのボタン表示・切替は、実画面での確認が必要です。</div>
 
 <div class="tutorial-wrap" data-tutorial="f-ratio"><h4>実際の操作動画</h4><video controls playsinline preload="metadata" aria-label="対売上高比率の表示の操作動画"><source src="videos/%E5%AF%BE%E5%A3%B2%E4%B8%8A%E9%AB%98%E6%AF%94%E7%8E%87%E3%81%AE%E8%A1%A8%E7%A4%BA.mp4" type="video/mp4">動画を再生できない場合は<a href="videos/%E5%AF%BE%E5%A3%B2%E4%B8%8A%E9%AB%98%E6%AF%94%E7%8E%87%E3%81%AE%E8%A1%A8%E7%A4%BA.mp4">動画を開く</a>。</video><p class="tutorial-hint">再生・一時停止・早送り・巻き戻しができます。場面移動は動画を4分割した暫定位置です。</p><div class="tutorial-jumps" aria-label="操作場面への移動"><button type="button" data-seek="0" title="推移表で損益計算書等を開く">1 推移表で損益計算書等を開く</button>
 <button type="button" data-seek="10" title="比率表示の切替ボタンを押す">2 比率表示の切替ボタンを押す</button>
@@ -670,12 +684,14 @@
 <h3>クラウド請求書の操作補助</h3>
 <dl><dt>対象画面</dt><dd>MoneyForward クラウド請求書</dd><dt>操作方法</dt><dd>前／次の請求書への切り替え、消費税欄の一括設定、Ctrl+S（MacはCmd+S）で保存、一括メール送信からの除外</dd></dl>
 <p>一括メール送信の除外は、対象から外すところまでです。拡張機能からメールを送ることはありません。</p>
-<h4>4つの操作補助</h4>
+<h4>請求書の操作補助</h4>
 <ol class="steps">
-<li><strong>前の請求書／次の請求書：</strong>クラウド請求書の一覧から請求書を開き、前後のボタンで表示する請求書を切り替えます。</li>
-<li><strong>Ctrl+Sで保存：</strong>請求書の編集画面で <code>Ctrl+S</code>（Macは <code>Cmd+S</code>）を押します。詳細設定など、どのタブを開いていても保存できます。</li>
-<li><strong>一括メール送信から除外：</strong>メールを送らない請求書を対象から除外し、請求書一覧で必要なものを選び直して画面を開き直します。この操作ではメールは送信されません。</li>
-<li><strong>消費税欄の一括設定：</strong>請求書一覧で複数の請求書にチェックを入れ、詳細設定の「消費税欄を表示する」「課税対象外の内訳欄表示」をまとめてオン／オフにします。対象の請求書を変更して保存します。</li>
+<li><strong>前の請求書／次の請求書：</strong>一覧から開いた請求書を、前後の請求書に切り替えます。</li>
+<li><strong>Ctrl+Sで保存：</strong>請求書の編集画面で <code>Ctrl+S</code>（Macは <code>Cmd+S</code>）を押して保存します。</li>
+<li><strong>一括メール送信から除外：</strong>メールを送らない請求書を除外し、一覧で必要な請求書を選び直します。メールは送信しません。各請求書の取引先名も確認できます。「送付先順に並べる」は画面の表示順だけを変更し、送信内容は変えません。</li>
+<li><strong>送付先未登録だけ表示：</strong>請求書一覧で、メール送信時の宛先（TO）が未登録の請求書に印を付け、該当する請求書だけに絞ります。</li>
+<li><strong>消費税欄の一括設定：</strong>複数の請求書で「消費税欄を表示する」などの設定をまとめて変更し、保存します。</li>
+<li><strong>添付ファイルのドラッグ＆ドロップ：</strong>請求書の「添付ファイル」タブへ対応形式のファイルをドロップして添付します。</li>
 </ol>
 <h4>添付ファイルのドラッグ＆ドロップ</h4><p>請求書の詳細で「添付ファイル」タブを開き、PDF、CSV、Excel、JPGまたはPNGを添付枠にドロップします。添付が開始されるため、対象の請求書とファイルを先に確認してください。</p>
 <figure class="update-shot"><a href="images/normal-invoice-drop.webp"><img src="images/normal-invoice-drop.webp" alt="ドラッグ中の「ここにドロップして添付」" loading="lazy"></a><figcaption>ドラッグ中の「ここにドロップして添付」</figcaption></figure>
@@ -690,10 +706,10 @@
 <button type="button" data-seek="10" title="対象の機能を探す">2 対象の機能を探す</button>
 <button type="button" data-seek="20" title="設定をオン・オフする">3 設定をオン・オフする</button>
 <button type="button" data-seek="30" title="設定後の表示を確認する">4 設定後の表示を確認する</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>拡張機能の設定を開く</li><li>対象の機能を探す</li><li>設定をオン・オフする</li><li>設定後の表示を確認する</li></ol></div></section>
-<section class="feature" id="f-taxsys-expand"><h3>TaxSys 仕訳の横幅調整</h3><p>TaxSysの「OCR出力結果」で、開いた仕訳の表を画面幅に収めます。仕訳内容は変更しません。</p><ol class="steps"><li>機能の設定から「TaxSys 仕訳の横幅調整」をオンにし、必要に応じて画面を再読み込みします。初期はオフです。</li><li>TaxSys側で仕訳を開きます。拡張機能は借方・貸方の表の横幅を調整し、コード列・空の部門列を隠します。</li><li>必要なら「ルール適用済を薄くする」を押します。</li></ol><div class="note">一括開閉はTaxSys本体をご利用ください。拡張機能側の「仕訳を開く／閉じる」ボタンと自動開閉は廃止しました。</div></section>
+<section class="feature" id="f-taxsys-expand"><h3>TaxSys 仕訳の横幅調整</h3><p>TaxSysの「OCR出力結果」で、開いた仕訳の表を画面幅に収めます。仕訳内容は変更しません。</p><ol class="steps"><li>機能の設定から「TaxSys 仕訳の横幅調整」をオンにします。初期はオフです。</li><li>TaxSys側で仕訳を開きます。表の幅を整え、コード列・空の部門列を隠します。</li><li>必要に応じて「ルール適用済を薄くする」を使います。</li><li>「突合先証憑で絞る」を押すたびに、「なしだけ」→「ありだけ」→「絞らない」と切り替えます。条件に合わない行は消さずに薄く表示します。</li></ol><div class="note">一括開閉はTaxSys本体をご利用ください。v4.63.0で突合先証憑の有無で確認しやすくする表示切替を追加しました。</div></section>
 
 <section class="feature" id="f-taxsys-assist">
-<h3>TaxSys 仕訳ルールを過去の元帳から入力</h3>
+<h3>TaxSys 仕訳ルールを過去の元帳から入力 <span class="update-marker update-marker-fix">修正</span></h3>
 <dl><dt>対象画面</dt><dd>TaxSys ＞ OCR出力結果 ＞ 仕訳ルールの新規作成</dd><dt>CSV</dt><dd>MFの総勘定元帳、またはMJSの仕訳日記帳（推奨）・元帳</dd></dl>
 <p>過去の仕訳を摘要や科目で検索して1件選び、相手側の科目・補助科目・部門・課税区分・税区分（税率）・摘要文言の入力を補助します。自動で保存はしません。</p>
 <h4>使い方</h4><ol class="steps">
@@ -705,7 +721,7 @@
 <li>入力された科目・補助科目・部門・課税区分・税率・摘要を確認します。入らなかった項目や、CSVに値がなく変更されなかった項目は画面で確認し、必要に応じて手で選び直します。</li>
 <li>内容を確かめてから、利用者がTaxSysの「保存」を押します。</li>
 </ol>
-<div class="note"><ul>
+<div class="note"><ul><li>v4.65.0では、CSV保存に失敗した理由を表示するよう修正しました。拡張機能を更新した後に古いTaxSysタブで読み込んだ場合は、タブを再読み込み（F5）してから再度お試しください。保存容量の上限に達した場合も、件数を減らして読み込む案内を確認してください。</li>
 <li>読み込んだCSVはこのパソコンのChromeに、顧問先・タブごとに保存します。外部へ自動送信しません。別の口座では、その口座のCSVを読み込んでください。</li>
 <li>相手を1つに決められない「諸口」の行は候補から除きます。CSVに情報がない項目は、現在の値が残るため、必ず確認してください。</li>
 <li>古い形式でCSVを取り込んでいる場合は、更新後に「元帳CSVを読み込む」で読み込み直してください。</li>
@@ -728,15 +744,15 @@
 <section class="feature" id="f-calc-input"><h3>金額欄の電卓 </h3><p>振替伝票入力、仕訳帳の編集、総勘定元帳の詳細の金額欄で、数字のあとに + - * / を押して式を入力できます。結果を確認してEnterを押すと金額欄へ入ります。</p><div class="note">円未満は切り捨てです。登録・保存は自動で行いません。借貸の一致はMF画面で確認してください。</div></section>
 <section class="feature" id="f-menu-newtab"><h3>メニューのリンクを新しいタブで開く </h3><p>MF左メニューと画面上部のパンくずから開くリンクを新しいタブで開き、元の画面を残します。Altキーを押しながらリンクを押すと同じタブで移動します。</p><div class="note">ログアウト、年度・事業者の切替、もともと別タブで開くリンクなどは対象外です。</div></section>
 <section class="feature" id="f-tb-yoy"><h3>残高試算表の前年同期比 </h3><p>残高試算表に前年同期・増減額・増減率の列を追加します。急増・急減などの印で確認し、「印のある科目だけ」に絞れます。「前年同期比を表示」を押して使います。</p><div class="note">科目名で照合します。同名科目など取り違えのおそれがある行は空欄になる場合があります。製造原価報告書・複数部門など一部条件は未確認です。</div><figure class="update-shot"><a href="images/v457-trial-balance-yoy.svg" target="_blank" rel="noopener"><img src="images/v457-trial-balance-yoy.svg" alt="残高試算表の前年同期比の表示例" loading="lazy"></a><figcaption>残高試算表の前年同期比の表示例</figcaption></figure></section>
-<section class="feature" id="f-trend3"><h3>3期比較グラフ <span class="update-marker update-marker-fix">修正</span></h3><p>推移表の監査画面から、当期・前期・前々期の月次推移をグラフ表示します。損益は月次または累計、貸借は月末残高。表はコピーできます。</p><div class="note">年度を自動で切り替えて読み取ります。中止後は元の年度に戻る処理を待ってください。未入力の将来月は空欄・線なしで表示します。</div><p>v4.57.0では、中止時に前期のまま残る問題、確認画面が背面に隠れる問題、表が縮小される問題を修正しました。原因は切替中の状態管理、画面の重なり順、拡張機能の表を推移表と誤認していたことです。</p><p>決算期を変更した場合は、当期の各月に対応する1年前・2年前の同じ月を複数年度から取り込んで比較します。取り込めない月は空欄になり、グラフの下に理由が表示されます。</p><figure class="update-shot"><a href="images/v457-three-year-graph.svg" target="_blank" rel="noopener"><img src="images/v457-three-year-graph.svg" alt="3期比較グラフの表示例" loading="lazy"></a><figcaption>3期比較グラフの表示例</figcaption></figure></section>
-<section class="feature" id="f-prior-fill"><h3>決算期変更の前期補完 <span class="update-marker update-marker-new">NEW</span></h3><p>決算期の変更で前期が短くなり、MFの前期比較で前年同月の数字が表示されない場合に、前々期の数字を取り込んで補います。</p><ol><li>「前期比較」で、前年同月が短い前期に含まれない期間を表示します。</li><li>表の上の「前々期の数字を取り込んで補う」を押して確認します。拡張機能が必要な年度を読み取り、元の年度へ戻ります。</li><li>黄色で表示される補完箇所と、表の上の案内で補った月を確認します。前々期にだけある科目も行として表示します。補助科目の行は「補助科目を表示」のときに出ます。</li></ol><p>累計は1年前の同じ期間で比較します。損益はその期間の合計、貸借は比較対象月の月末残高です。補完結果は拡張機能のMJS書式PDF、単月＋累計、残高試算表の前年同期比、月次財務分析にも反映されます。</p><div class="note">部門指定時と、貸借対照表の「決算整理のみ」は補完対象外です。MF純正PDFには補完結果は反映されません。</div></section>
+<section class="feature" id="f-trend3"><h3>3期比較グラフ </h3><p>推移表の監査画面から、当期・前期・前々期の月次推移をグラフ表示します。損益は月次または累計、貸借は月末残高。表はコピーできます。</p><div class="note">年度を自動で切り替えて読み取ります。中止後は元の年度に戻る処理を待ってください。未入力の将来月は空欄・線なしで表示します。</div><p>v4.57.0では、中止時に前期のまま残る問題、確認画面が背面に隠れる問題、表が縮小される問題を修正しました。原因は切替中の状態管理、画面の重なり順、拡張機能の表を推移表と誤認していたことです。</p><p>決算期を変更した場合は、当期の各月に対応する1年前・2年前の同じ月を複数年度から取り込んで比較します。取り込めない月は空欄になり、グラフの下に理由が表示されます。</p><figure class="update-shot"><a href="images/v457-three-year-graph.svg" target="_blank" rel="noopener"><img src="images/v457-three-year-graph.svg" alt="3期比較グラフの表示例" loading="lazy"></a><figcaption>3期比較グラフの表示例</figcaption></figure></section>
+<section class="feature" id="f-prior-fill"><h3>決算期変更の前期補完 </h3><p>決算期の変更で前期が短くなり、MFの前期比較で前年同月の数字が表示されない場合に、前々期の数字を取り込んで補います。</p><ol><li>「前期比較」で、前年同月が短い前期に含まれない期間を表示します。</li><li>表の上の「前々期の数字を取り込んで補う」を押して確認します。拡張機能が必要な年度を読み取り、元の年度へ戻ります。</li><li>黄色で表示される補完箇所と、表の上の案内で補った月を確認します。前々期にだけある科目も行として表示します。補助科目の行は「補助科目を表示」のときに出ます。</li></ol><p>累計は1年前の同じ期間で比較します。損益はその期間の合計、貸借は比較対象月の月末残高です。補完結果は拡張機能のMJS書式PDF、単月＋累計、残高試算表の前年同期比、月次財務分析にも反映されます。</p><div class="note">部門指定時と、貸借対照表の「決算整理のみ」は補完対象外です。MF純正PDFには補完結果は反映されません。</div></section>
 <section class="feature" id="f-closing-compare"><h3>決算整理の前年比較 </h3><p>前期・当期の決算整理仕訳を科目別に比較します。前期だけにある科目、当期にもある科目、前期の摘要例を確認でき、「まだ無い」科目はコピーできます。質問文には事務所向け3種類のひな形があります。</p><div class="note">確認候補として利用してください。決算整理仕訳が期末月より前の日付の場合に読み落とす可能性があり、そのケースは未確認です。仕訳の保存・変更は行いません。</div><figure class="update-shot"><a href="images/v457-closing-compare.svg" target="_blank" rel="noopener"><img src="images/v457-closing-compare.svg" alt="決算整理の前年比較の表示例" loading="lazy"></a><figcaption>決算整理の前年比較の表示例</figcaption></figure></section>
 <section class="feature" id="f-voucher-check"><h3>証憑なしの印と不明点リストの下書き </h3><p>仕訳帳の期間内から証憑がない候補を抽出し、選んだ仕訳について質問文を作成します。質問文はコピーして利用者が送ります。</p><p>給与・給料・賃金・賞与・役員報酬を含む科目は初期設定で対象外です（設定で変更可）。メモにhttp://またはhttps://のリンクがある仕訳は証憑ありとみなす設定もあります。</p><div class="note">v4.57.0で対象外科目の条件を補強しました。メモURL実例での判定は未確認です。印は取引Noのすぐ下に表示するよう修正しました。</div><figure class="update-shot"><a href="images/v457-voucher-check.svg" target="_blank" rel="noopener"><img src="images/v457-voucher-check.svg" alt="証憑なし候補の抽出結果と質問文の下書き（修正後）" loading="lazy"></a><figcaption>証憑なし候補の抽出結果と質問文の下書き（修正後）</figcaption></figure></section>
 <section class="feature" id="f-book-check"><h3>帳簿チェック </h3><p>推移表の数字と仕訳を確認項目別にまとめます。毎月定額、突出科目、残高が残る科目、大きな仕訳などを確認できます。推移表を月次で開き、監査画面から起動します。</p><div class="note">結果は確認の合図で、誤りと断定するものではありません。集計行を誤って指摘する問題を修正しました。貸借対照表を取得できないときは0件でなく未判定と理由を表示します。API読込後の画面表示は未確認です。</div><figure class="update-shot"><a href="images/v457-book-check.svg" target="_blank" rel="noopener"><img src="images/v457-book-check.svg" alt="帳簿チェックの結果（集計行を除外した修正後）" loading="lazy"></a><figcaption>帳簿チェックの結果（集計行を除外した修正後）</figcaption></figure></section>
 <section class="feature" id="f-rule-doctor"><h3>自動仕訳ルール健康診断 </h3><p>単一自動仕訳ルールから、二度と当たらない可能性がある完全一致ルール、同じ店の重複、要確認候補を一覧にします。</p><div class="note">「直す」はMFのルールを書き換えます。最初は1件だけ確認してください。重複や要確認は自動修正しません。直した履歴はタブを閉じるまで元に戻せます。</div><figure class="update-shot"><a href="images/v457-rule-health.svg" target="_blank" rel="noopener"><img src="images/v457-rule-health.svg" alt="自動仕訳ルール健康診断の結果" loading="lazy"></a><figcaption>自動仕訳ルール健康診断の結果</figcaption></figure></section>
 <!-- ============ 更新情報 ============ -->
 <!-- BEGIN AUTO FEATURE INVENTORY -->
-<h2 id="all-features">機能設定に掲載される全機能（50項目）</h2>
+<h2 id="all-features">機能設定に掲載される全機能（54項目）</h2>
 <p>Chromeの拡張機能アイコンから開く「機能の設定」に対応する機能一覧です。名称と説明はGitHub最新版の機能設定に合わせています。各操作では対象画面と処理内容をご確認ください。</p>
 <div class="feature-inventory">
 <details class="ver"><summary>1. ホームの連携サービスを画面の幅に合わせて広げる</summary><div class="body"><p>ホーム画面の連携サービス（口座・カードの一覧）を、画面の幅に合わせて横に3〜6列まで並べます。「他N件の連携をすべて表示」も、開いたときに自動で押します。</p></div></details>
@@ -803,10 +819,27 @@
 <details class="ver"><summary>48. 証憑なしの確認</summary><div class="body"><p>証憑がない仕訳を抽出し、選んだ仕訳の質問文を下書きします。給与・賞与等は初期設定で対象外です。</p></div></details>
 <details class="ver"><summary>49. 帳簿チェック</summary><div class="body"><p>推移表や仕訳の確認項目を一覧表示し、判定できない場合は理由を示します。</p></div></details>
 <details class="ver"><summary>50. 自動仕訳ルール健康診断</summary><div class="body"><p>二度と当たらないルールや重複候補などを診断します。修正は確認後に手動で実行します。</p></div></details>
+<details class="ver"><summary>51. 振替伝票の仕訳をまとめて複製</summary><div class="body"><p>振替伝票入力の一覧で選んだ仕訳をまとめ、画面上部の入力欄に1件の仕訳として写します。日付などは先頭の仕訳の値を使うため、内容を確認してから利用者が登録します。</p></div></details>
+<details class="ver"><summary>52. 振替伝票の金額だけクリア</summary><div class="body"><p>振替伝票入力欄の金額だけを空にし、勘定科目などの内容は残します。金額を入力し直すときに使います。登録はしません。</p></div></details>
+<details class="ver"><summary>53. 振替伝票の金額を反対側へコピー</summary><div class="body"><p>各行で借方・貸方の一方だけに入力されている金額を、空欄の反対側へ同額で入力します。両側に金額がある行は変更せず、登録もしません。</p></div></details>
+<details class="ver"><summary>54. 送付先が未登録の請求書を絞り込む</summary><div class="body"><p>クラウド請求書の一覧で、送付先（TO）が未登録の請求書に印を付け、対象だけを表示します。メールは送信されません。</p></div></details>
 <!-- END AUTO FEATURE INVENTORY -->
 <h2 id="history">更新情報</h2>
 <p>新しい順に並べています。各バージョンの見出しを押すと開きます。分かりにくい点や不具合、要望は「機能の設定」画面の「ご意見・要望」から送ってください（v4.30.0以降。それ以前は監査画面）。</p>
 <!-- 新しいバージョンは、この直下に追加する -->
+<details class="ver" open id="update-history-v4650"><summary>v4.65.0<small>2026年12月6日・通常版</small></summary><div class="body"><ul>
+<li><a href="#f-journal-tools">金額を反対側へコピー</a>を追加。行の借方・貸方の片方だけに入った金額を、空いている側へ同額で入力します。仕訳は登録しません。</li>
+<li><a href="#f-ledger">推移表・残高試算表の元帳横開き</a>で、新しい画面の集計行を見分けられるよう修正しました。画面の目印が変わり、日別残高が表示されない場合があったためです。</li>
+<li><a href="#f-ratio">売上高比率の表示</a>を製造原価報告書タブにも対応しました。MFの画面構造が変わり、売上高合計の行を画面から読めなくなっていたことが原因です。</li>
+<li><a href="#f-mjs-print">MJS書式PDF</a>の推移表に、取得できる場合は月次推移製造原価報告書を追加しました。MFの取得先が未確認だったため、これまでは出力していませんでした。前期比較PDFの欄外注記も削除しました。</li>
+<li><a href="#f-taxsys-assist">TaxSysの元帳CSV読込</a>で、保存できなかった理由を案内するよう修正しました。拡張機能更新後の古い画面や保存容量上限などを区別します。</li>
+</ul><p>配布ZIP：<a href="https://drive.google.com/file/d/1NQB--xM34EHJY5HsrajXSkYrQU-lZxZ9/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.65.0（初回導入・更新共通）</a></p><p>確認範囲：ソース上で確認した変更とテスト結果を反映。実機では、金額コピーの拡張機能ボタン、製造原価報告書タブの比率切替、MJS書式PDFの製造原価報告書出力は未確認です。</p></div></details>
+<details class="ver"><summary>v4.64.0<small>2026年12月5日・通常版</small></summary><div class="body"><ul><li><a href="#f-journal-tools">振替伝票の仕訳をまとめて複製</a>と「金額だけクリア」を追加。複製では選んだ仕訳を入力欄へ写し、登録は利用者が行います。</li></ul><p>開発者の画面で3件の仕訳を入力欄へ写す確認が行われています。登録は押していません。</p></div></details>
+<details class="ver"><summary>v4.63.0<small>2026年12月5日・通常版</small></summary><div class="body"><ul><li><a href="#f-taxsys-expand">TaxSys OCR出力結果</a>に、突合先証憑の有無で確認する切替を追加。「なしだけ」→「ありだけ」→「絞らない」の順で切り替え、対象外の行は薄く表示します。</li></ul></div></details>
+<details class="ver"><summary>v4.62.0<small>2026年12月4日・通常版</small></summary><div class="body"><ul><li><a href="#f-invoice">一括メール送信画面</a>に「送付先順に並べる」「元の順に戻す」を追加。表示順だけを送付先（TO）順に変え、メールの内容は変えません。</li></ul></div></details>
+<details class="ver"><summary>v4.61.0<small>2026年12月4日・通常版</small></summary><div class="body"><ul><li><a href="#f-invoice">送付先未登録だけ表示</a>を追加。送付先（TO）が空になる請求書に印を付け、対象だけに絞り込みます。</li></ul></div></details>
+<details class="ver"><summary>v4.60.0<small>2026年12月4日・通常版</small></summary><div class="body"><ul><li><a href="#f-invoice">一括メール送信画面</a>に各請求書の取引先名を表示しました。送り先の確認をしやすくします。</li></ul></div></details>
+
 <details class="ver" open id="update-history-v4590"><summary>v4.59.0<small>2026年12月3日・通常版</small></summary><div class="body"><ul><li><a href="#f-trend3">3期比較グラフ</a>を決算期の変更に対応。従来は年度名と期首からの順番で比較していたため、短い年度が取り込まれず、比較月がずれることがありました。必要な年度を期間で判定し、1年前・2年前の同じ月を比較します。取り込めない月は空欄にして、その理由を表示します。</li><li>v4.58.0で追加した<a href="#f-prior-fill">決算期変更の前期補完</a>を含みます。短い前期に前年同月が含まれず、MFの前期列が0になる場合、前々期から前年同月の数字を取り込んで補えます。</li></ul></div></details>
 <details class="ver" id="update-history-20261203"><summary>v4.57.0<small>2026年12月3日・通常版</small></summary><div class="body"><figure class="update-shot"><a href="images/mf-v4.57.0-update.svg"><img src="images/mf-v4.57.0-update.svg" alt="MF業務サポート v4.57.0 の主な更新内容" loading="lazy" style="width:100%;height:auto;display:block"></a><figcaption>検証用デモデータで確認した画面例</figcaption></figure><ul><li><a href="#f-rule-doctor">自動仕訳ルール健康診断</a>を追加。</li><li>3期比較で、年度切替中に中止すると前期のまま残る問題を修正。処理中の状態を保持して元の年度への復帰を待ちます。</li><li>確認画面が監査画面の背面に隠れる問題を修正。監査画面を閉じてから確認を出します。</li><li>3期比較の表が縮小される問題を修正。原因は拡張機能の表を推移表と取り違えていたことです。表文字を14pxにし、未入力月は空欄・線なしにしました。</li><li><a href="#f-book-check">帳簿チェック</a>が集計行を誤指摘する問題を修正。貸借対照表が取れない項目は0件とせず、未判定と理由を表示します。</li><li><a href="#f-voucher-check">証憑なしの確認</a>で給与・賞与等が候補に混ざる問題を修正。対象外科目の条件不足が原因です。メモURLを証憑ありとみなす設定も追加しました（実例での判定は未確認）。印の位置も修正しました。</li><li><a href="#f-closing-compare">決算整理の前年比較</a>を仕訳単位の比較に改修し、日付・取引No・摘要例と質問ひな形を追加。</li></ul><p>配布ZIP：<a href="https://drive.google.com/file/d/1ljZbHGlyNRKA_46Y2xkL67BYTlR9JoS8/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.57.0（初回導入・更新共通）</a> ／ <a href="https://drive.google.com/file/d/1UFELED1CpNCwpZf9DHkxTQ0SJe2d_TF5/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">更新紹介画像 PNG</a></p><p>実機確認済み：デモ事業所で、年度復帰・確認画面・帳簿チェック・対象外科目・比較画面などを確認。未確認：メモURLの実例、健康診断の修正・復元、帳簿チェックのAPI読込後の画面表示。</p></div></details>
 <details class="ver"><summary>v4.56.0<small>2026年12月2日・通常版</small></summary><div class="body"><ul><li><a href="#f-book-check">帳簿チェック</a>を追加。毎月定額、突出科目、残高が残る科目などを確認項目別に表示します。</li></ul></div></details>
