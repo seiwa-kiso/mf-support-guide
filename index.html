@@ -127,7 +127,7 @@
 <span class="badge">非公式・公開ガイド</span>
 <h1>MF業務サポート 導入・更新ガイド</h1>
 <p>MoneyForwardクラウド会計などの業務を助ける Chrome 拡張機能の、導入・更新方法と更新情報です。</p>
-<p>通常版：<strong>v4.69.4</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
+<p>通常版：<strong>v4.69.5</strong>（最新版ZIPを配布中）　（旧名称：MoneyForward 監査ツール）</p>
 </div>
 </header>
 <nav class="toc"><div class="wrap">
@@ -142,7 +142,7 @@
 <div class="guide-layout">
 <aside class="guide-sidebar" aria-label="機能一覧"><details id="sidebar-disclosure" open><summary>機能一覧 <span>52</span></summary><nav class="sidebar-content" aria-label="機能別の操作ガイド"><a class="sidebar-overview" href="#list">すべての機能を見る</a>
 <div class="sidebar-group"><h2>入力・修正<span>10</span></h2><ul>
-<li><a href="#f-line-edit" data-feature-link>仕訳帳 明細の一括修正</a></li>
+<li><a href="#f-line-edit" data-feature-link>仕訳帳 明細の一括修正 <span class="update-marker update-marker-fix">修正</span></a></li>
 <li><a href="#f-sheet-import" data-feature-link>Googleスプレッドシート取込補助</a></li>
 <li><a href="#f-subitem" data-feature-link>補助科目クイック追加</a></li>
 <li><a href="#f-journal-tools" data-feature-link>振替伝票の複製・金額補助</a></li>
@@ -159,12 +159,12 @@
 <li><a href="#f-anomaly" data-feature-link>いつもと違う仕訳</a></li>
 <li><a href="#f-aiprompt" data-feature-link>AI監査プロンプト</a></li>
 <li><a href="#f-checklist" data-feature-link>決算チェックリスト</a></li>
-<li><a href="#f-closing-compare" data-feature-link>決算整理の前年比較</a></li>
-<li><a href="#f-voucher-check" data-feature-link>証憑なしの確認</a></li>
+<li><a href="#f-closing-compare" data-feature-link>決算整理の前年比較 <span class="update-marker update-marker-fix">修正</span></a></li>
+<li><a href="#f-voucher-check" data-feature-link>証憑なしの確認 <span class="update-marker update-marker-fix">修正</span></a></li>
 <li><a href="#f-book-check" data-feature-link>帳簿チェック</a></li>
 <li><a href="#f-rule-doctor" data-feature-link>自動仕訳ルール健康診断</a></li>
 <li><a href="#f-voucher" data-feature-link>証憑を別ウィンドウで確認</a></li>
-<li><a href="#f-tag" data-feature-link>突合タグ付け</a></li>
+<li><a href="#f-tag" data-feature-link>突合タグ付け <span class="update-marker update-marker-fix">修正</span></a></li>
 </ul></div>
 <div class="sidebar-group"><h2>分析・レポート<span>4</span></h2><ul>
 <li><a href="#f-monthly" data-feature-link>月次分析</a></li>
@@ -197,7 +197,7 @@
 <li><a href="#f-calendar" data-feature-link>日付カレンダーの土日祝表示</a></li>
 <li><a href="#f-invoice" data-feature-link>クラウド請求書の操作補助</a></li>
 <li><a href="#f-settings" data-feature-link>機能の設定</a></li>
-<li><a href="#f-taxsys-expand" data-feature-link>TaxSys 仕訳の横幅調整 <span class="update-marker update-marker-fix">修正</span></a></li>
+<li><a href="#f-taxsys-expand" data-feature-link>TaxSys 仕訳の横幅調整</a></li>
 <li><a href="#f-taxsys-assist" data-feature-link>TaxSys 過去仕訳からルール入力</a></li>
 <li><a href="#f-balance-monthly" data-feature-link>口座残高の月別照合</a></li>
 <li><a href="#f-loan-manager" data-feature-link>借入金管理（試作版）</a></li>
@@ -207,10 +207,10 @@
 </ul></div>
 </nav></details></aside>
 <main class="wrap">
-<section class="box" id="update-20261223" aria-labelledby="update-20261223-title"><h3 id="update-20261223-title">通常版 v4.69.4 の更新（2026年12月23日）</h3><p>前回配布 v4.69.3 → v4.69.4。TaxSysの画面変更により表示されなくなっていた「ルール適用済を薄くする」「突合先証憑で絞る」の2ボタンを修正しました。</p><div class="note">更新後は拡張機能を再読み込みし、TaxSysの画面も再読み込み（F5）してください。機能の設定で「TaxSys 仕訳の横幅調整」をオンにすると利用できます（初期設定はオフ）。</div><div class="note"><strong>重要：v4.65.0・v4.66.0を使用している方は必ず更新してください。</strong>旧配布ZIPの一部ファイルに行途中の改行が入り、「ws is not defined」エラーが出たり、一部の機能が動かなくなったりします。必ず最新版に更新し、更新後もエラーが出る場合は開発担当者へ連絡してください。</div><p><a href="#update-history-v4694">今回の更新内容</a> ／ <a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.4 配布ZIPを開く</a> ／ <a href="#guide">導入・更新方法</a></p></section>
+<section class="box" id="update-20261224" aria-labelledby="update-20261224-title"><h3 id="update-20261224-title">通常版 v4.69.5 の更新（2026年12月24日）</h3><p>前回配布 v4.69.4 → v4.69.5。ノートパソコンなど幅の狭い画面で、仕訳帳上部のボタンの文字が折り返し、「インポート」が下に落ちる不具合を修正しました。狭い画面ではボタンを2段に分け、広い画面では従来どおり1行で表示します。</p><div class="note">更新後は拡張機能を再読み込みし、仕訳帳の画面も再読み込み（F5）してください。設定の変更は不要です。 ボタンを押したときの動きは変更していません。</div><div class="note"><strong>重要：v4.65.0・v4.66.0を使用している方は必ず更新してください。</strong>旧配布ZIPの一部ファイルに行途中の改行が入り、「ws is not defined」エラーが出たり、一部の機能が動かなくなったりします。必ず最新版に更新し、更新後もエラーが出る場合は開発担当者へ連絡してください。</div><p><a href="#update-history-v4695">今回の更新内容</a> ／ <a href="https://drive.google.com/file/d/1YTdNYpm3iMRNXwblbwudHzfXJGSjh3FO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.5 配布ZIPを開く</a> ／ <a href="#guide">導入・更新方法</a></p></section>
 <h2 id="list">できること</h2>
 <div class="fgrid">
-<a class="fcard" href="#f-line-edit"><span class="ico">✏️</span><h3>仕訳帳 明細の一括修正</h3><p>選んだ明細行だけ、科目・部門・税区分・摘要をまとめて修正します。</p></a>
+<a class="fcard" href="#f-line-edit"><span class="ico">✏️</span><h3>仕訳帳 明細の一括修正 <span class="update-marker update-marker-fix">修正</span></h3><p>選んだ明細行だけ、科目・部門・税区分・摘要をまとめて修正します。</p></a>
 <a class="fcard" href="#f-sheet-import"><span class="ico">📥</span><h3>Googleスプレッドシート取込補助</h3><p>現金出納帳（取引明細）をGoogleスプレッドシートで管理する顧問先向け。仕訳帳のインポート画面からExcel形式で保存できます。</p></a>
 <a class="fcard" href="#f-subitem"><span class="ico">➕</span><h3>補助科目クイック追加</h3><p>画面を離れずに、補助科目をすばやく追加します。</p></a>
 <a class="fcard" href="#f-journal-tools"><span class="ico">⇄</span><h3>振替伝票の複製・金額補助</h3><p>タグ・メモを写さない複製、仕訳のまとめて複製、金額のクリア、借貸の反対側へのコピーを補助します。</p></a>
@@ -225,7 +225,7 @@
 <a class="fcard" href="#f-aiprompt"><span class="ico">🤖</span><h3>AI監査プロンプト</h3><p>仕訳帳・総勘定元帳の内容を、AIに確認させる文章に整えて書き出します。</p></a>
 <a class="fcard" href="#f-checklist"><span class="ico">📝</span><h3>決算チェックリスト</h3><p>勘定科目ごとに決算前の確認項目をチェックします。</p></a>
 <a class="fcard" href="#f-voucher"><span class="ico">🧾</span><h3>証憑を別ウィンドウで確認</h3><p>仕訳帳・補助元帳・総勘定元帳・振替伝票入力の証憑を別ウィンドウで確認できます。</p></a>
-<a class="fcard" href="#f-tag"><span class="ico">🏷️</span><h3>突合タグ付け</h3><p>照合済みの仕訳行にタグを付けます。</p></a>
+<a class="fcard" href="#f-tag"><span class="ico">🏷️</span><h3>突合タグ付け <span class="update-marker update-marker-fix">修正</span></h3><p>照合済みの仕訳行にタグを付けます。</p></a>
 <a class="fcard" href="#f-monthly"><span class="ico">📈</span><h3>月次分析</h3><p>推移表と前期比較から、変動の大きい科目を抽出します。 操作動画あり。</p></a>
 <a class="fcard" href="#f-mgmt"><span class="ico">📊</span><h3>経営状況レポート </h3><p>主要指標・グラフとAI回答をまとめ、説明文の編集・追加、要確認事項の掲載設定や業種別の見方に対応します。</p></a>
 
@@ -248,7 +248,7 @@
 <a class="fcard" href="#f-calendar"><span class="ico">📆</span><h3>日付カレンダーの土日祝表示</h3><p>請求書・見積書・納品書・領収書の日付選択を補助します。</p></a>
 <a class="fcard" href="#f-invoice"><span class="ico">📨</span><h3>クラウド請求書の操作補助</h3><p>請求書の切り替え、保存、メール除外、送付先未登録の絞り込み、送付先順の確認、添付を補助します。</p></a>
 <a class="fcard" href="#f-settings"><span class="ico">🔧</span><h3>機能の設定</h3><p>使う機能だけを選べます。</p></a>
-<a class="fcard" href="#f-taxsys-expand"><span class="ico">📂</span><h3>TaxSys 仕訳の横幅調整 <span class="update-marker update-marker-fix">修正</span></h3><p>仕訳の横幅を調整し、ルール適用済や突合先証憑の有無で行を薄く表示できます。初期設定はオフです。</p></a>
+<a class="fcard" href="#f-taxsys-expand"><span class="ico">📂</span><h3>TaxSys 仕訳の横幅調整</h3><p>仕訳の横幅を調整し、ルール適用済や突合先証憑の有無で行を薄く表示できます。初期設定はオフです。</p></a>
 <a class="fcard" href="#f-taxsys-assist"><span class="ico">🧩</span><h3>TaxSys 過去仕訳からルール入力</h3><p>CSVから過去の仕訳を選び、ルールの入力を補助します。初期設定はオフです。</p></a>
 <a class="fcard" href="#f-balance-monthly"><span class="ico">⚖️</span><h3>口座残高の月別照合</h3><p>差額のある月と日別の明細を確認できます。</p></a>
 <a class="fcard" href="#f-loan-manager"><span class="ico">📋</span><h3>借入金管理（試作版）</h3><p>返済予定と帳簿残高・銀行引落を照合します。</p></a>
@@ -259,13 +259,13 @@
 <a class="fcard" href="#f-tb-yoy"><span class="ico">📊</span><h3>試算表の前年同期比</h3><p>期間を絞った前年同期比に対応。損益計算書・製造原価報告書では期途中から選ぶと4列で表示します。</p></a>
 <a class="fcard" href="#f-trend3"><span class="ico">📈</span><h3>3期比較グラフ</h3><p>月次推移をグラフで比較します。決算期を変更した場合も前年・前々年の同じ月を比べられます。</p></a>
 <a class="fcard" href="#f-prior-fill"><span class="ico">📊</span><h3>決算期変更の前期補完</h3><p>短い前期に含まれない前年同月の数字を、前々期から取り込みます。</p></a>
-<a class="fcard" href="#f-closing-compare"><span class="ico">🧾</span><h3>決算整理の前年比較</h3><p>決算整理仕訳を比べ、科目や摘要の確認を補助します。</p></a>
-<a class="fcard" href="#f-voucher-check"><span class="ico">📎</span><h3>証憑なしの確認</h3><p>証憑リンクも考慮して候補を抽出し、質問文の下書きを作ります。</p></a>
+<a class="fcard" href="#f-closing-compare"><span class="ico">🧾</span><h3>決算整理の前年比較 <span class="update-marker update-marker-fix">修正</span></h3><p>決算整理仕訳を比べ、科目や摘要の確認を補助します。</p></a>
+<a class="fcard" href="#f-voucher-check"><span class="ico">📎</span><h3>証憑なしの確認 <span class="update-marker update-marker-fix">修正</span></h3><p>証憑リンクも考慮して候補を抽出し、質問文の下書きを作ります。</p></a>
 <a class="fcard" href="#f-book-check"><span class="ico">☑️</span><h3>帳簿チェック</h3><p>推移表や仕訳を複数の確認項目に沿って表示します。</p></a>
 <a class="fcard" href="#f-rule-doctor"><span class="ico">🩺</span><h3>自動仕訳ルール健康診断</h3><p>当たりにくいルールや重複候補を一覧で確認します。</p></a></div>
 <!-- ============ 導入・更新方法 ============ -->
 <h2 id="guide">導入・更新方法</h2>
-<p><strong>今回の配布ファイル（v4.69.4）：</strong><a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">初回導入・更新共通ZIPをダウンロード（Drive）</a><br><code>MF業務サポート_v4.69.4_初回導入・更新共通.zip</code></p><div class="note"><strong>v4.65.0・v4.66.0をご使用の方は必ず更新してください。</strong>旧ZIPの一部ファイルが破損しており、「ws is not defined」のエラーが出たり、一部の機能が動かなかったりします。必ず上記のv4.69.4のZIPを使用してください。更新後もエラーが出る場合は開発担当者へ連絡してください。</div>
+<p><strong>今回の配布ファイル（v4.69.5）：</strong><a href="https://drive.google.com/file/d/1YTdNYpm3iMRNXwblbwudHzfXJGSjh3FO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">初回導入・更新共通ZIPをダウンロード（Drive）</a><br><code>MF業務サポート_v4.69.5_初回導入・更新共通.zip</code></p><div class="note"><strong>v4.65.0・v4.66.0をご使用の方は必ず更新してください。</strong>旧ZIPの一部ファイルが破損しており、「ws is not defined」のエラーが出たり、一部の機能が動かなかったりします。必ず上記のv4.69.5のZIPを使用してください。更新後もエラーが出る場合は開発担当者へ連絡してください。</div>
 <p>配布ZIPは初回導入・2回目以降の更新で共通です。初めて使う方は「① 初めて導入する」、すでに使っている方は「② 2回目以降の更新」へ進んでください。</p>
 <p>Chatworkの配布案内のリンク、または上記の最新版ZIPのリンクからダウンロードします。Googleドライブ上で「コピーを作成」する必要はありません。</p>
 <details class="ver" open id="guide-first-install">
@@ -288,7 +288,7 @@
 </div>
 <h4>動画の操作手順</h4>
 <ol class="steps">
-<li><strong>配布案内から最新版ZIPをダウンロードする。</strong>Chatworkの配布案内にあるダウンロードリンク、または<a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.4のZIPファイル（Drive）</a>を開き、<code>MF業務サポート_v4.69.4_初回導入・更新共通.zip</code> をPCに保存します。</li>
+<li><strong>配布案内から最新版ZIPをダウンロードする。</strong>Chatworkの配布案内にあるダウンロードリンク、または<a href="https://drive.google.com/file/d/1YTdNYpm3iMRNXwblbwudHzfXJGSjh3FO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.5のZIPファイル（Drive）</a>を開き、<code>MF業務サポート_v4.69.5_初回導入・更新共通.zip</code> をPCに保存します。</li>
 <li><strong>ZIPを開いて「すべて展開」を押す。</strong>ダウンロードしたZIPを開き、エクスプローラー上部の「すべて展開」を押します。展開後、ZIPの中にあったバージョン付きフォルダが作られます。ZIPのままではChromeに読み込めません。</li>
 <li><strong>デスクトップなどへ展開する。</strong>展開先の「参照」から保存場所を選び、「フォルダーの選択」→「展開」を押します。展開後は、中に <code>manifest.json</code> が直接入っているフォルダを確認してください。このフォルダが読み込み対象です。導入後は、削除・移動・名前変更しないでください。</li>
 <li><strong>Chromeの拡張機能管理画面を開く。</strong>Chrome右上の拡張機能アイコン（パズルの形）から「拡張機能を管理」を押します。アドレスバーに <code>chrome://extensions/</code> と入力しても開けます。右上の「デベロッパー モード」をオンにします（動画では、すでにオンになっています）。</li>
@@ -319,19 +319,19 @@
 </div>
 <h4>動画の操作手順</h4>
 <ol class="steps">
-<li><strong>最新版ZIPをダウンロードして展開する。</strong>Chatworkの配布案内、または<a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.4のZIPファイル（Drive）</a>から<code>MF業務サポート_v4.69.4_初回導入・更新共通.zip</code> をダウンロードします。ZIPを開いて「すべて展開」を押し、展開後にできる <code>manifest.json</code> が直接入っているフォルダを開きます。</li>
+<li><strong>最新版ZIPをダウンロードして展開する。</strong>Chatworkの配布案内、または<a href="https://drive.google.com/file/d/1YTdNYpm3iMRNXwblbwudHzfXJGSjh3FO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.5のZIPファイル（Drive）</a>から<code>MF業務サポート_v4.69.5_初回導入・更新共通.zip</code> をダウンロードします。ZIPを開いて「すべて展開」を押し、展開後にできる <code>manifest.json</code> が直接入っているフォルダを開きます。</li>
 <li><strong>現在使用中のフォルダを確認する。</strong>Chrome右上の拡張機能アイコンから「拡張機能を管理」を開き、「MF業務サポート」の「詳細」を押します。下へスクロールして「ソース」の「ロード元」を押すと、使用中のフォルダを開けます。上書き前に、そのフォルダ全体を別の場所へコピーしてバックアップしてください（バックアップ操作は動画には含まれていません）。v4.65.0・v4.66.0のファイルには破損があるため、旧版に戻さないでください。</li>
 <li><strong>最新版の「中身」をすべてコピーする。</strong>今回展開した <code>manifest.json</code> が直接入っているフォルダを開き、<code>manifest.json</code> や各ファイル・サブフォルダをすべて選んでコピーします。ZIPから展開したバージョン付きフォルダごと、使用中のフォルダへ入れる操作ではありません。</li>
 <li><strong>使用中のフォルダへ貼り付けて置き換える。</strong>手順2で確認した使用中のフォルダへ貼り付けます。「同じ名前のファイルがあります」と表示されたら「ファイルを置き換える」を選びます。使用中のフォルダ自体は削除・移動・名前変更しないでください。</li>
 <li><strong>Chromeで拡張機能を再読み込みする。</strong>拡張機能の管理画面へ戻り、更新した「MF業務サポート」の再読み込みボタン（丸い矢印）を押します。「詳細」を開いている場合は、左上の戻る矢印で一覧へ戻れます。</li>
-<li><strong>バージョンを確認し、MoneyForwardも再読み込みする。</strong>「MF業務サポート」の表示バージョンが <strong>v4.69.4</strong> になったことを確認します。開いているMoneyForwardやTaxSysの画面も再読み込み（F5）して完了です（画面の再読み込みは動画には含まれていません）。</li>
+<li><strong>バージョンを確認し、MoneyForwardも再読み込みする。</strong>「MF業務サポート」の表示バージョンが <strong>v4.69.5</strong> になったことを確認します。開いているMoneyForwardやTaxSysの画面も再読み込み（F5）して完了です（画面の再読み込みは動画には含まれていません）。</li>
 </ol>
 </div>
 <div class="note"><p>ファイルを置き換えただけでは反映されません。必ずChromeで拡張機能を再読み込みし、開いているMoneyForwardの画面も再読み込みしてください。</p></div>
 </div>
 </details>
 <h3>導入・更新できたかの確認</h3>
-<p>拡張機能の管理画面で「MF業務サポート」のバージョンが、<strong>v4.69.4</strong> になっていることを確認します。同じ名前の拡張機能が複数ある場合は「詳細」の「ロード元」で対象を確認してください。</p>
+<p>拡張機能の管理画面で「MF業務サポート」のバージョンが、<strong>v4.69.5</strong> になっていることを確認します。同じ名前の拡張機能が複数ある場合は「詳細」の「ロード元」で対象を確認してください。</p>
 <h3>うまく導入・更新できない場合</h3>
 <ol class="steps">
 <li>ZIPを「すべて展開」しているか確認します。</li>
@@ -340,7 +340,7 @@
 <li>Chromeで拡張機能を再読み込みし、MoneyForwardの画面も再読み込みしているか確認します。</li>
 </ol>
 <p>それでも反映されない場合は、開発担当者へ連絡してください。</p>
-<section class="feature"><h3>PDF出力で「ws is not defined」と表示される場合</h3><p>PDFを出力しようとすると「PDFを作成できませんでした。ws is not defined」と表示される場合は、以前配布したv4.65.0・v4.66.0のZIPで一部のファイルが壊れていたことが原因として考えられます。</p><ol class="steps"><li><a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.4のZIPをダウンロード</a>します。</li><li>このガイドの更新手順に沿って更新します。</li><li>更新後、MoneyForwardの画面を再読み込みします。</li></ol><p>それでも表示されるときは、拡張機能の管理画面に出ているバージョン番号を添えて担当者に連絡してください。</p><figure class="update-shot"><a href="images/mf-v4.69.3-pdf-error-guide.png"><img src="images/mf-v4.69.3-pdf-error-guide.png" alt="PDF作成時にws is not definedと表示される場合の更新手順" loading="lazy"></a><figcaption>PDF作成エラーが表示された場合の対処（v4.69.3時点の画像です。現在は最新版のZIPを使用してください）</figcaption></figure></section>
+<section class="feature"><h3>PDF出力で「ws is not defined」と表示される場合</h3><p>PDFを出力しようとすると「PDFを作成できませんでした。ws is not defined」と表示される場合は、以前配布したv4.65.0・v4.66.0のZIPで一部のファイルが壊れていたことが原因として考えられます。</p><ol class="steps"><li><a href="https://drive.google.com/file/d/1YTdNYpm3iMRNXwblbwudHzfXJGSjh3FO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">v4.69.5のZIPをダウンロード</a>します。</li><li>このガイドの更新手順に沿って更新します。</li><li>更新後、MoneyForwardの画面を再読み込みします。</li></ol><p>それでも表示されるときは、拡張機能の管理画面に出ているバージョン番号を添えて担当者に連絡してください。</p><figure class="update-shot"><a href="images/mf-v4.69.3-pdf-error-guide.png"><img src="images/mf-v4.69.3-pdf-error-guide.png" alt="PDF作成時にws is not definedと表示される場合の更新手順" loading="lazy"></a><figcaption>PDF作成エラーが表示された場合の対処（v4.69.3時点の画像です。現在は最新版のZIPを使用してください）</figcaption></figure></section>
 <!-- ============ 併用おすすめ拡張機能 ============ -->
 <h2 id="related-tools">一緒に使ってほしい拡張機能</h2>
 <section class="feature">
@@ -365,8 +365,8 @@
 <section class="feature" id="f-item-purge"><h3>勘定科目の一括削除 </h3><p>他社会計ソフトから移行した際などに誤って作成した不要な勘定科目・補助科目を、MF側で削除可能なものに限り選んで削除します。通常版専用・初期設定オフです。</p><ol class="steps"><li>拡張機能の設定で本機能をオンにし、勘定科目設定を開きます。</li><li>「科目を一括削除」で候補を開き、残す科目のチェックを外します。</li><li>表示された候補を再確認し、「削除」と入力して実行します。</li><li>完了後に削除件数と失敗した科目を確認して再読み込みします。</li></ol><div class="note"><strong>注意：</strong>削除した科目は元に戻せません。運用中の顧問先では使用せず、バックアップと検証用事業者での動作確認後に限り利用してください。</div></section>
 <section class="feature" id="f-sheet-import"><h3>Googleスプレッドシート取込補助</h3><dl><dt>対象画面</dt><dd>会計帳簿 ＞ 仕訳帳 ＞ インポート</dd><dt>操作方法</dt><dd>帳簿を選択 → URLを貼る → Excel形式で保存 → 保存したファイルを選択 → インポート</dd></dl><p>現金出納帳（取引明細）をExcelではなくGoogleスプレッドシートで管理している顧問先のデータを、MFへ取り込むための補助機能です。仕訳帳のインポート画面にURLを貼り付けることでExcel形式で保存でき、変換の手間を減らせます。ファイルが自動で選択・登録される機能ではありません。</p><ol class="steps"><li>顧問先にはMFの現金出納帳のインポート用テンプレートをスプレッドシートで開き、列の構成を変えずに取引明細を入力してもらいます。</li><li>仕訳帳の「インポート」を開き、「現金出納帳」を選びます。</li><li>「Googleスプレッドシートから取り込む場合」の欄にURLを貼り、「Excel形式で保存」を押します。Googleへのログインと閲覧権限が必要です。</li><li>保存されたExcelファイルを下の「ファイルを選択」で自分で選び、「インポート」を押します。</li><li>MFの最終確認画面で日付・科目・金額などを確認し、問題がなければ利用者が登録します。</li></ol><div class="note"><strong>注意：</strong>MFのテンプレートをスプレッドシートで開いて入力したものが対象です。任意の表の変換・登録を保証するものではありません。現金出納帳のダミー3行で最終確認まで実機確認済み（v4.69.2、登録せず中止。v4.69.3で当該機能のファイル変更なし）。現金出納帳以外の帳簿は未確認です。</div><figure class="update-shot"><a href="images/mf-v4.69.3-sheet-import-menu.png"><img src="images/mf-v4.69.3-sheet-import-menu.png" alt="仕訳帳のインポートメニュー（現金出納帳の例）" loading="lazy"></a><figcaption>仕訳帳のインポートメニュー（現金出納帳の例）</figcaption></figure><figure class="update-shot"><a href="images/mf-v4.69.3-sheet-import-url.png"><img src="images/mf-v4.69.3-sheet-import-url.png" style="max-width:440px;margin:0 auto" alt="URLを貼り「Excel形式で保存」。保存後は自分でファイルを選択" loading="lazy"></a><figcaption>URLを貼り「Excel形式で保存」。保存後は自分でファイルを選択</figcaption></figure><figure class="update-shot"><a href="images/mf-v4.69.3-sheet-import-check.png"><img src="images/mf-v4.69.3-sheet-import-check.png" alt="MFの最終確認画面（ダミーデータ・登録前）" loading="lazy"></a><figcaption>MFの最終確認画面（ダミーデータ・登録前）</figcaption></figure></section>
 <section class="feature" id="f-line-edit">
-<h3>仕訳帳 明細の一括修正</h3>
-<dl><dt>対象画面</dt><dd>会計帳簿 ＞ 仕訳帳</dd><dt>操作方法</dt><dd>「明細を一括修正」→ 絞り込み → 行にチェック → 変更内容を指定 → 確認して保存</dd></dl>
+<h3>仕訳帳 明細の一括修正 <span class="update-marker update-marker-fix">修正</span></h3>
+<dl><dt>対象画面</dt><dd>会計帳簿 ＞ 仕訳帳</dd><dt>ボタンの場所</dt><dd>仕訳帳上部の「明細を一括修正」（ノートパソコンなど狭い画面では下の段）</dd><dt>操作方法</dt><dd>「明細を一括修正」→ 絞り込み → 行にチェック → 変更内容を指定 → 確認して保存</dd></dl>
 <p>借方・貸方の明細行ごとに選べます。勘定科目・補助科目・部門・税区分・摘要を変更でき、結果画面や履歴（最大10回分・30日間）から元に戻せます。保存前後にMF上の仕訳を再取得して確認します。</p>
 
 <div class="tutorial-wrap" data-tutorial="f-line-edit"><h4>実際の操作動画</h4><video controls playsinline preload="metadata" aria-label="仕訳帳 明細の一括修正の操作動画"><source src="videos/%E4%BB%95%E8%A8%B3%E5%B8%B3%20%E6%98%8E%E7%B4%B0%E3%81%AE%E4%B8%80%E6%8B%AC%E4%BF%AE%E6%AD%A3.mp4" type="video/mp4">動画を再生できない場合は<a href="videos/%E4%BB%95%E8%A8%B3%E5%B8%B3%20%E6%98%8E%E7%B4%B0%E3%81%AE%E4%B8%80%E6%8B%AC%E4%BF%AE%E6%AD%A3.mp4">動画を開く</a>。</video><p class="tutorial-hint">再生・一時停止・早送り・巻き戻しができます。場面移動は動画を4分割した暫定位置です。</p><div class="tutorial-jumps" aria-label="操作場面への移動"><button type="button" data-seek="0" title="仕訳帳で対象の明細行を選ぶ">1 仕訳帳で対象の明細行を選ぶ</button>
@@ -468,7 +468,7 @@
 <button type="button" data-seek="20" title="科目ごとの確認項目を調べる">3 科目ごとの確認項目を調べる</button>
 <button type="button" data-seek="30" title="確認結果を手動でチェックする">4 確認結果を手動でチェックする</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>「取引管理 ＞ 監査」を開く</li><li>「チェックリストを開く」を押す</li><li>科目ごとの確認項目を調べる</li><li>確認結果を手動でチェックする</li></ol></div></section>
 <section class="feature" id="f-voucher"><h3>証憑を別ウィンドウで確認</h3><dl><dt>対象画面</dt><dd>仕訳帳・補助元帳・総勘定元帳・振替伝票入力</dd><dt>操作方法</dt><dd>クリップを押す → 別ウィンドウで確認 → 前の仕訳／次の仕訳</dd></dl><ol class="steps"><li>対象画面で証憑が付いている仕訳の証憑欄にあるクリップを押します。</li><li>その仕訳の証憑が1つの別ウィンドウに縦に並びます。仕訳帳では表示中の伝票が薄い青になります。</li><li>各資料の拡大・縮小（50〜300%）・回転や、資料をつかんで動かす操作で確認します。Ctrl＋ホイールで拡大・縮小できます。</li><li>「前の仕訳」「次の仕訳」、または←・→キーで証憑のある前後の仕訳へ切り替えます。</li></ol><p>上の「キー設定」で操作キーを変えられます。通常のホイールは初期状態ではスクロールです。Zキーでホイールの動作を切り替えます。保存済みの証憑や仕訳は変更しません。</p><div class="note">ファイルの追加・削除にはクリップの真下の「＋」、またはAlt＋クリップでMF本来の画面を開きます。元の帳簿・入力画面のタブは開いたままにしてください。証憑のある仕訳だけが対象です。200件ごとのページ送り・複数タブ・大きなPDFの細かい動作は未確認です。</div><p>旧「証憑を連続表示」ボタンの機能は廃止しました。現在のクリップから開く操作を使用してください。</p></section>
-<section class="feature" id="f-tag"><h3>突合タグ付け</h3><dl><dt>対象画面</dt><dd>仕訳帳・補助元帳・総勘定元帳</dd><dt>操作方法</dt><dd>証憑と照合済みの仕訳行をクリックしてタグ付け。もう一度クリックすると解除します。</dd></dl><p>変更するのはタグだけです。日付・金額・科目・摘要・メモ・証憑は変更しません。証憑の別ウィンドウ表示とは別機能です。</p><div class="tutorial-wrap" data-tutorial="f-tag"><h4>実際の操作動画</h4><video controls playsinline preload="metadata" aria-label="突合タグ付けの操作動画"><source src="videos/%E7%AA%81%E5%90%88%E3%82%BF%E3%82%B0%E4%BB%98%E3%81%91.mp4" type="video/mp4">動画を再生できない場合は<a href="videos/%E7%AA%81%E5%90%88%E3%82%BF%E3%82%B0%E4%BB%98%E3%81%91.mp4">動画を開く</a>。</video><p class="tutorial-hint">再生・一時停止・早送り・巻き戻しができます。場面移動は動画を4分割した暫定位置です。</p><div class="tutorial-jumps" aria-label="操作場面への移動"><button type="button" data-seek="0">1 仕訳帳・補助元帳・総勘定元帳を開く</button><button type="button" data-seek="10">2 対象期間を表示し証憑を確認する</button><button type="button" data-seek="20">3 照合済みの仕訳行をクリックする</button><button type="button" data-seek="30">4 もう一度クリックしてタグを解除する</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>仕訳帳・補助元帳・総勘定元帳を開く</li><li>対象期間を表示し証憑を確認する</li><li>照合済みの仕訳行をクリックする</li><li>もう一度クリックしてタグを解除する</li></ol></div></section>
+<section class="feature" id="f-tag"><h3>突合タグ付け <span class="update-marker update-marker-fix">修正</span></h3><dl><dt>対象画面</dt><dd>仕訳帳・補助元帳・総勘定元帳</dd><dt>ボタンの場所</dt><dd>仕訳帳上部のタグのマーク（ノートパソコンなど狭い画面では下の段）</dd><dt>操作方法</dt><dd>タグのマークを押してオンにし、証憑と照合済みの仕訳行をクリックしてタグ付け。もう一度クリックすると解除します。</dd></dl><p>変更するのはタグだけです。日付・金額・科目・摘要・メモ・証憑は変更しません。証憑の別ウィンドウ表示とは別機能です。</p><div class="tutorial-wrap" data-tutorial="f-tag"><h4>実際の操作動画</h4><video controls playsinline preload="metadata" aria-label="突合タグ付けの操作動画"><source src="videos/%E7%AA%81%E5%90%88%E3%82%BF%E3%82%B0%E4%BB%98%E3%81%91.mp4" type="video/mp4">動画を再生できない場合は<a href="videos/%E7%AA%81%E5%90%88%E3%82%BF%E3%82%B0%E4%BB%98%E3%81%91.mp4">動画を開く</a>。</video><p class="tutorial-hint">再生・一時停止・早送り・巻き戻しができます。場面移動は動画を4分割した暫定位置です。</p><div class="tutorial-jumps" aria-label="操作場面への移動"><button type="button" data-seek="0">1 仕訳帳・補助元帳・総勘定元帳を開く</button><button type="button" data-seek="10">2 対象期間を表示し証憑を確認する</button><button type="button" data-seek="20">3 照合済みの仕訳行をクリックする</button><button type="button" data-seek="30">4 もう一度クリックしてタグを解除する</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>仕訳帳・補助元帳・総勘定元帳を開く</li><li>対象期間を表示し証憑を確認する</li><li>照合済みの仕訳行をクリックする</li><li>もう一度クリックしてタグを解除する</li></ol></div></section>
 <section class="feature" id="f-monthly">
 <h3>月次分析</h3>
 <dl><dt>対象画面</dt><dd>会計帳簿 ＞ 推移表／前期比較</dd><dt>操作方法</dt><dd>画面上の案内（1〜5）の「次にすること」に沿って進める</dd></dl>
@@ -711,7 +711,7 @@
 <button type="button" data-seek="10" title="対象の機能を探す">2 対象の機能を探す</button>
 <button type="button" data-seek="20" title="設定をオン・オフする">3 設定をオン・オフする</button>
 <button type="button" data-seek="30" title="設定後の表示を確認する">4 設定後の表示を確認する</button><button type="button" data-rewind="10">↶ 10秒戻す</button></div><h4>動画の操作手順</h4><ol class="steps"><li>拡張機能の設定を開く</li><li>対象の機能を探す</li><li>設定をオン・オフする</li><li>設定後の表示を確認する</li></ol></div></section>
-<section class="feature" id="f-taxsys-expand"><h3>TaxSys 仕訳の横幅調整 <span class="update-marker update-marker-fix">修正</span></h3><p>TaxSysの「OCR出力結果」で、開いた仕訳の表を画面幅に収めます。仕訳内容は変更しません。</p><ol class="steps"><li>機能の設定から「TaxSys 仕訳の横幅調整」をオンにします。初期はオフです。</li><li>TaxSys側で仕訳を開きます。表の幅を整え、コード列・空の部門列を隠します。</li><li>「OCR出力結果」のツールバーにある「ルール適用」のすぐ右に、拡張機能の「ルール適用済を薄くする」「突合先証憑で絞る」の2つのボタンが表示されます。</li><li>必要に応じて「ルール適用済を薄くする」を押し、ルールを適用した行を薄く表示して未適用の行を確認します。</li><li>「突合先証憑で絞る」を押すたびに、「なしだけ」→「ありだけ」→「絞らない」と切り替えます。条件に合わない行は消さずに薄く表示します。</li></ol><div class="note">一括開閉はTaxSys本体をご利用ください。v4.63.0で突合先証憑の有無で確認しやすくする表示切替を追加しました。TaxSysは画面内の移動ではページを読み直さないため、OCR画面に移動した際に機能が出ないことがありました。現在の画面URLを確認するよう修正しました。</div><div class="note"><strong>v4.69.4で修正：</strong>TaxSysのボタン名が「仕訳ルール適用」から「ルール適用」に変更されたため、拡張機能の2つのボタンが表示されなくなっていました。修正後は「ルール適用」のすぐ右に再び表示されます。更新後は拡張機能を再読み込みし、TaxSysの画面も再読み込み（F5）してください。表示されないときは「TaxSys 仕訳の横幅調整」がオンか確認してください。</div></section>
+<section class="feature" id="f-taxsys-expand"><h3>TaxSys 仕訳の横幅調整</h3><p>TaxSysの「OCR出力結果」で、開いた仕訳の表を画面幅に収めます。仕訳内容は変更しません。</p><ol class="steps"><li>機能の設定から「TaxSys 仕訳の横幅調整」をオンにします。初期はオフです。</li><li>TaxSys側で仕訳を開きます。表の幅を整え、コード列・空の部門列を隠します。</li><li>「OCR出力結果」のツールバーにある「ルール適用」のすぐ右に、拡張機能の「ルール適用済を薄くする」「突合先証憑で絞る」の2つのボタンが表示されます。</li><li>必要に応じて「ルール適用済を薄くする」を押し、ルールを適用した行を薄く表示して未適用の行を確認します。</li><li>「突合先証憑で絞る」を押すたびに、「なしだけ」→「ありだけ」→「絞らない」と切り替えます。条件に合わない行は消さずに薄く表示します。</li></ol><div class="note">一括開閉はTaxSys本体をご利用ください。v4.63.0で突合先証憑の有無で確認しやすくする表示切替を追加しました。TaxSysは画面内の移動ではページを読み直さないため、OCR画面に移動した際に機能が出ないことがありました。現在の画面URLを確認するよう修正しました。</div><div class="note"><strong>v4.69.4で修正：</strong>TaxSysのボタン名が「仕訳ルール適用」から「ルール適用」に変更されたため、拡張機能の2つのボタンが表示されなくなっていました。修正後は「ルール適用」のすぐ右に再び表示されます。更新後は拡張機能を再読み込みし、TaxSysの画面も再読み込み（F5）してください。表示されないときは「TaxSys 仕訳の横幅調整」がオンか確認してください。</div></section>
 
 <section class="feature" id="f-taxsys-assist">
 <h3>TaxSys 仕訳ルールを過去の元帳から入力</h3>
@@ -751,8 +751,8 @@
 <section class="feature" id="f-tb-yoy"><h3>残高試算表の前年同期比</h3><p>残高試算表に前年同期・増減額・増減率の列を追加します。急増・急減などの印で確認し、「印のある科目だけ」に絞れます。v4.69.3では、期間を絞った場合でも同じ期間で正しく比較できるようにしました。</p><ol class="steps"><li>「会計帳簿 ＞ 残高試算表」を開き、貸借対照表・損益計算書・製造原価報告書から確認する表を選びます。</li><li>確認したい期間を選び、「前年同期比を表示」を押します。</li><li>前年同期・増減額・増減率を確認します。損益計算書・製造原価報告書で期途中の月から選ぶと「当期（選択期間）」の列も増え、4列になります。</li><li>増減額・増減率と印を確認します。必要なら「印のある科目だけ表示」で絞ります。</li></ol><div class="note"><strong>見方：</strong>期途中から選んだ場合、損益計算書・製造原価報告書のMFの「期間残高」は期首からの累計なので、増減額の計算は「当期（選択期間）」－「前年同期」です。貸借対照表および期首からの期間は3列のままです。同名科目が複数ある場合は誤対応を防ぐため空欄になることがあります。複数部門の事業所での動作は未確認です。</div><figure class="update-shot"><a href="images/mf-v4.69.3-yoy-three-columns.png"><img src="images/mf-v4.69.3-yoy-three-columns.png" alt="期首の4月から9月を選んだ3列の表示例（v4.69.1）" loading="lazy"></a><figcaption>期首の4月から9月を選んだ3列の表示例（v4.69.1）</figcaption></figure><figure class="update-shot"><a href="images/mf-v4.69.3-yoy-four-columns.png"><img src="images/mf-v4.69.3-yoy-four-columns.png" alt="6月から9月を選んだ4列の表示例（v4.69.2の実画面）" loading="lazy"></a><figcaption>6月から9月を選んだ4列の表示例（v4.69.2の実画面）</figcaption></figure></section>
 <section class="feature" id="f-trend3"><h3>3期比較グラフ </h3><p>推移表の監査画面から、当期・前期・前々期の月次推移をグラフ表示します。損益は月次または累計、貸借は月末残高。表はコピーできます。</p><div class="note">年度を自動で切り替えて読み取ります。中止後は元の年度に戻る処理を待ってください。未入力の将来月は空欄・線なしで表示します。</div><p>v4.57.0では、中止時に前期のまま残る問題、確認画面が背面に隠れる問題、表が縮小される問題を修正しました。原因は切替中の状態管理、画面の重なり順、拡張機能の表を推移表と誤認していたことです。</p><p>決算期を変更した場合は、当期の各月に対応する1年前・2年前の同じ月を複数年度から取り込んで比較します。取り込めない月は空欄になり、グラフの下に理由が表示されます。</p><figure class="update-shot"><a href="images/v457-three-year-graph.svg" target="_blank" rel="noopener"><img src="images/v457-three-year-graph.svg" alt="3期比較グラフの表示例" loading="lazy"></a><figcaption>3期比較グラフの表示例</figcaption></figure></section>
 <section class="feature" id="f-prior-fill"><h3>決算期変更の前期補完 </h3><p>決算期の変更で前期が短くなり、MFの前期比較で前年同月の数字が表示されない場合に、前々期の数字を取り込んで補います。</p><ol><li>「前期比較」で、前年同月が短い前期に含まれない期間を表示します。</li><li>表の上の「前々期の数字を取り込んで補う」を押して確認します。拡張機能が必要な年度を読み取り、元の年度へ戻ります。</li><li>黄色で表示される補完箇所と、表の上の案内で補った月を確認します。前々期にだけある科目も行として表示します。補助科目の行は「補助科目を表示」のときに出ます。</li></ol><p>累計は1年前の同じ期間で比較します。損益はその期間の合計、貸借は比較対象月の月末残高です。補完結果は拡張機能のMJS書式PDF、単月＋累計、残高試算表の前年同期比、月次財務分析にも反映されます。</p><div class="note">部門指定時と、貸借対照表の「決算整理のみ」は補完対象外です。MF純正PDFには補完結果は反映されません。</div></section>
-<section class="feature" id="f-closing-compare"><h3>決算整理の前年比較 </h3><p>前期・当期の決算整理仕訳を科目別に比較します。前期だけにある科目、当期にもある科目、前期の摘要例を確認でき、「まだ無い」科目はコピーできます。質問文には事務所向け3種類のひな形があります。</p><div class="note">確認候補として利用してください。決算整理仕訳が期末月より前の日付の場合に読み落とす可能性があり、そのケースは未確認です。仕訳の保存・変更は行いません。</div><figure class="update-shot"><a href="images/v457-closing-compare.svg" target="_blank" rel="noopener"><img src="images/v457-closing-compare.svg" alt="決算整理の前年比較の表示例" loading="lazy"></a><figcaption>決算整理の前年比較の表示例</figcaption></figure></section>
-<section class="feature" id="f-voucher-check"><h3>証憑なしの印と不明点リストの下書き </h3><p>仕訳帳の期間内から証憑がない候補を抽出し、選んだ仕訳について質問文を作成します。質問文はコピーして利用者が送ります。</p><p>給与・給料・賃金・賞与・役員報酬を含む科目は初期設定で対象外です（設定で変更可）。メモにhttp://またはhttps://のリンクがある仕訳は証憑ありとみなす設定もあります。</p><div class="note">v4.57.0で対象外科目の条件を補強しました。メモURL実例での判定は未確認です。印は取引Noのすぐ下に表示するよう修正しました。</div><figure class="update-shot"><a href="images/v457-voucher-check.svg" target="_blank" rel="noopener"><img src="images/v457-voucher-check.svg" alt="証憑なし候補の抽出結果と質問文の下書き（修正後）" loading="lazy"></a><figcaption>証憑なし候補の抽出結果と質問文の下書き（修正後）</figcaption></figure></section>
+<section class="feature" id="f-closing-compare"><h3>決算整理の前年比較 <span class="update-marker update-marker-fix">修正</span></h3><dl><dt>ボタンの場所</dt><dd>仕訳帳上部の「決算整理の前年比較」（ノートパソコンなど狭い画面では下の段）</dd></dl><p>前期・当期の決算整理仕訳を科目別に比較します。前期だけにある科目、当期にもある科目、前期の摘要例を確認でき、「まだ無い」科目はコピーできます。質問文には事務所向け3種類のひな形があります。</p><div class="note">確認候補として利用してください。決算整理仕訳が期末月より前の日付の場合に読み落とす可能性があり、そのケースは未確認です。仕訳の保存・変更は行いません。</div><figure class="update-shot"><a href="images/v457-closing-compare.svg" target="_blank" rel="noopener"><img src="images/v457-closing-compare.svg" alt="決算整理の前年比較の表示例" loading="lazy"></a><figcaption>決算整理の前年比較の表示例</figcaption></figure></section>
+<section class="feature" id="f-voucher-check"><h3>証憑なしの印と不明点リストの下書き <span class="update-marker update-marker-fix">修正</span></h3><dl><dt>ボタンの場所</dt><dd>仕訳帳上部の「証憑なしを確認」（ノートパソコンなど狭い画面では下の段）</dd></dl><p>仕訳帳の期間内から証憑がない候補を抽出し、選んだ仕訳について質問文を作成します。質問文はコピーして利用者が送ります。</p><p>給与・給料・賃金・賞与・役員報酬を含む科目は初期設定で対象外です（設定で変更可）。メモにhttp://またはhttps://のリンクがある仕訳は証憑ありとみなす設定もあります。</p><div class="note">v4.57.0で対象外科目の条件を補強しました。メモURL実例での判定は未確認です。印は取引Noのすぐ下に表示するよう修正しました。</div><figure class="update-shot"><a href="images/v457-voucher-check.svg" target="_blank" rel="noopener"><img src="images/v457-voucher-check.svg" alt="証憑なし候補の抽出結果と質問文の下書き（修正後）" loading="lazy"></a><figcaption>証憑なし候補の抽出結果と質問文の下書き（修正後）</figcaption></figure></section>
 <section class="feature" id="f-book-check"><h3>帳簿チェック </h3><p>推移表の数字と仕訳を確認項目別にまとめます。毎月定額、突出科目、残高が残る科目、大きな仕訳などを確認できます。推移表を月次で開き、監査画面から起動します。</p><div class="note">結果は確認の合図で、誤りと断定するものではありません。集計行を誤って指摘する問題を修正しました。貸借対照表を取得できないときは0件でなく未判定と理由を表示します。API読込後の画面表示は未確認です。</div><figure class="update-shot"><a href="images/v457-book-check.svg" target="_blank" rel="noopener"><img src="images/v457-book-check.svg" alt="帳簿チェックの結果（集計行を除外した修正後）" loading="lazy"></a><figcaption>帳簿チェックの結果（集計行を除外した修正後）</figcaption></figure></section>
 <section class="feature" id="f-rule-doctor"><h3>自動仕訳ルール健康診断 </h3><p>単一自動仕訳ルールから、二度と当たらない可能性がある完全一致ルール、同じ店の重複、要確認候補を一覧にします。</p><div class="note">「直す」はMFのルールを書き換えます。最初は1件だけ確認してください。重複や要確認は自動修正しません。直した履歴はタブを閉じるまで元に戻せます。</div><figure class="update-shot"><a href="images/v457-rule-health.svg" target="_blank" rel="noopener"><img src="images/v457-rule-health.svg" alt="自動仕訳ルール健康診断の結果" loading="lazy"></a><figcaption>自動仕訳ルール健康診断の結果</figcaption></figure></section>
 <!-- ============ 更新情報 ============ -->
@@ -767,8 +767,8 @@
 <details class="ver"><summary>5. 補助科目クイック追加</summary><div class="body"><p>振替伝票入力画面から、勘定科目設定画面に移動せずに補助科目を追加できます。</p></div></details>
 <details class="ver"><summary>6. 摘要辞書</summary><div class="body"><p>振替伝票入力・総勘定元帳などの画面で、摘要欄に短縮語を打つと登録済みの摘要を候補に出し、選ぶと摘要欄に入れます。辞書は「摘要辞書を編集」ボタンから登録します。</p></div></details>
 <details class="ver"><summary>7. いつもと違う仕訳</summary><div class="body"><p>仕訳帳で、取引先ごとの普段の処理パターンから外れた仕訳・金額を検出します。</p></div></details>
-<details class="ver"><summary>8. 明細（行）単位の一括修正（仕訳帳）</summary><div class="body"><p>仕訳帳で、条件に合う行を一覧にしてチェックで選び、選んだ行だけの税区分・勘定科目・部門・摘要をまとめて変更します（MF純正の一括編集と違い、同じ仕訳の他の行は変わりません）。修正前の内容を記録し、30日間は元に戻せます。</p></div></details>
-<details class="ver"><summary>9. 証憑突合タグ付け（仕訳帳・元帳）</summary><div class="body"><p>月次の監査で証憑と突き合わせたあと、ツールバーのタグのマークを押してオンにし、仕訳の行をクリックするだけで、指定したタグ（初期値は「証憑確認済」）を付けます。付いている行をもう一度クリックすると外れます。タグ以外（金額・摘要・日付・証憑）は変わりません。ツールバーにボタンが出ない画面では、タグのボタンを消込チェックのボタンの隣に並べて出します。</p></div></details>
+<details class="ver"><summary>8. 明細（行）単位の一括修正（仕訳帳） <span class="update-marker update-marker-fix">修正</span></summary><div class="body"><p>仕訳帳で、条件に合う行を一覧にしてチェックで選び、選んだ行だけの税区分・勘定科目・部門・摘要をまとめて変更します（MF純正の一括編集と違い、同じ仕訳の他の行は変わりません）。修正前の内容を記録し、30日間は元に戻せます。</p><p>仕訳帳上部の「明細を一括修正」は、ノートパソコンなど狭い画面では下の段に表示されます。</p></div></details>
+<details class="ver"><summary>9. 証憑突合タグ付け（仕訳帳・元帳） <span class="update-marker update-marker-fix">修正</span></summary><div class="body"><p>月次の監査で証憑と突き合わせたあと、ツールバーのタグのマークを押してオンにし、仕訳の行をクリックするだけで、指定したタグ（初期値は「証憑確認済」）を付けます。付いている行をもう一度クリックすると外れます。タグ以外（金額・摘要・日付・証憑）は変わりません。ツールバーにボタンが出ない画面では、タグのボタンを消込チェックのボタンの隣に並べて出します。</p><p>仕訳帳上部のタグのマークは、ノートパソコンなど狭い画面では下の段に表示されます。</p></div></details>
 <details class="ver"><summary>10. 諸口の中身表示（総勘定元帳・補助元帳）</summary><div class="body"><p>元帳で相手勘定科目が「諸口」になる行（複合仕訳）の摘要欄に、その仕訳の全行（借方／貸方・科目・補助科目・金額）を自動で表示します。「詳細」ボタンを押さなくても中身が見えます。表示するだけで、仕訳は変更しません。</p></div></details>
 <details class="ver"><summary>11. 証憑を別ウィンドウで開く</summary><div class="body"><p>仕訳帳・補助元帳・総勘定元帳・振替伝票入力で証憑が付いた仕訳のクリップを押すと、別ウィンドウで証憑を確認できます。証憑や仕訳は変更しません。<a href="#f-voucher">操作方法</a></p></div></details>
 <details class="ver"><summary>12. 証憑ボタンを押すだけで開く（仕訳帳・無印版とPlus版）</summary><div class="body"><p>仕訳帳（無印版・Plus版）で、証憑のクリップのボタンを押すと、ファイルの一覧を出さずに、その仕訳の証憑すべてを、1つの別ウィンドウに縦に並べて表示します。別ウィンドウの各証憑の見出しにある「縮小」「拡大」（50〜300%）で細かい字を大きくして見られ、「左に回転」「右に回転」で、向きの違う資料（横向きにスキャンしたものなど）を回せます（証憑ごとに倍率と角度を覚えます）。資料の上で Ctrl キーを押しながらホイールを回すと、ポインターの場所を中心に拡大・縮小できます（ホイールだけで拡大縮小したい場合は、上のバーのボタン、またはZキーで「拡大縮小」に切り替えられます）。各ボタンには、押すキー（標準は ＋ － 0 L R Z ← →）が表示され、上のバーの「キー設定」で、押しやすいキーに変えられます。拡大した資料は、マウスでつかんでドラッグして動かせます。別ウィンドウの「前の仕訳」「次の仕訳」ボタン（←→キーも可）で、クリップを押し直さずに、証憑のある前後の仕訳に切り替えられます。いま表示している証憑の伝票は、仕訳帳で（取引Noの行から下の明細の行まで）薄い青になります。証憑が無いときは、これまでどおりです。無印版では、MFが開く画面下のビューアは自動で閉じます。無印版・Plus版とも、各行のクリップの真下に小さな「＋」ボタンが出て、押すと、これまでの画面（ファイルの追加・削除ができる）が出ます（Altキーを押しながらクリップを押しても同じです）。無印版の証憑の取得には、MFの仕訳一覧の通信（読み取りのみ）を使います。各行のクリップの真下に小さな「＋」ボタンも出て、押すとファイルの追加などの一覧が出ます（Altキーを押しながらクリップを押しても同じです）。</p></div></details>
@@ -796,7 +796,7 @@
 <details class="ver"><summary>34. クラウド請求書 カレンダーの土日祝日の色分け</summary><div class="body"><p>クラウド請求書の日付入力（請求日・支払期限など）で開くカレンダーで、土曜を青、日曜と祝日を赤で表示します（祝日にカーソルを合わせると名前が出ます）。見た目だけを変え、データには触りません。</p></div></details>
 <details class="ver"><summary>35. 勘定科目の一括削除（クラウド会計・無印版） </summary><div class="body"><p>【初期はオフ。必要なときだけオンにしてください】他社ソフト（MJS等）からの移行で科目設定のファイルを間違って取り込み、不要な勘定科目・補助科目ができてしまったときに、勘定科目設定の画面左下に「科目を一括削除」ボタンを出します。MFが削除できるとしている科目（削除アイコンが付いたもの）を一覧にし、チェックを外したものを除いて、補助科目→勘定科目の順に1件ずつ削除します。「削除」と入力するまで実行できません。仕訳で使っている科目はMFが削除を拒否する想定で、拒否されたものは一覧で知らせます。消した科目は元に戻せません。</p></div></details>
 <details class="ver"><summary>36. クラウドBox 取引日の一括編集</summary><div class="body"><p>クラウドBoxのファイル一覧で、表示中のファイルをチェックで選び、取引日をまとめて同じ日付に変更します。</p></div></details>
-<details class="ver"><summary>37. TaxSys 仕訳の横幅調整 <span class="update-marker update-marker-fix">修正</span></summary><div class="body"><p>初期オフ。開いた仕訳の幅を整えます。「ルール適用」のすぐ右に「ルール適用済を薄くする」「突合先証憑で絞る」が表示されます。一括開閉はTaxSys本体をご利用ください。<a href="#f-taxsys-expand">操作方法</a></p></div></details>
+<details class="ver"><summary>37. TaxSys 仕訳の横幅調整</summary><div class="body"><p>初期オフ。開いた仕訳の幅を整えます。「ルール適用」のすぐ右に「ルール適用済を薄くする」「突合先証憑で絞る」が表示されます。一括開閉はTaxSys本体をご利用ください。<a href="#f-taxsys-expand">操作方法</a></p></div></details>
 <details class="ver"><summary>38. TaxSys 仕訳ルールを過去の元帳から入力 </summary><div class="body"><p>【初期はオフ。動きが安定するまで必要なときだけオンにしてください】TaxSysの「仕訳ルールの新規作成」の画面に「過去仕訳から入力」ボタンを出します。事前に、タブ（〇〇銀行など）ごとにMFの総勘定元帳、またはMJSの仕訳日記帳（元帳でも可。ただし元帳には税区分・補助科目が無い）のCSVを読み込んでおくと、その中から摘要・科目で検索して1件選ぶだけで、相手側の科目・補助科目・部門・税区分を入力します。「保存」は利用者が押します。読み込んだ元帳はこのパソコンのChromeの中にだけ保存します。</p></div></details>
 <details class="ver"><summary>39. 借入返済の資金繰り見通し</summary><div class="body"><p>返済計画表を読み込み、12か月の資金繰り表を作ります。</p></div></details>
 <details class="ver"><summary>40. 消費税精算ボタン</summary><div class="body"><p>消費税精算仕訳の仮受・仮払の入力欄に精算前の残高を入れます。保存は自動ではありません。</p></div></details>
@@ -820,8 +820,8 @@
 <details class="ver"><summary>45. 残高試算表の前年同期比</summary><div class="body"><p>前年同期・増減額・増減率の列を表示し、印のある科目だけに絞れます。期間を絞っても正しく比較します。損益計算書・製造原価報告書で期途中から選ぶ場合は「当期（選択期間）」が追加されます。</p></div></details>
 <details class="ver"><summary>46. 3期比較グラフ</summary><div class="body"><p>当期・前期・前々期の月次推移をグラフで比較します。</p></div></details>
 <details class="ver"><summary>決算期変更の前期補完</summary><div class="body"><p>短い前期に含まれない前年同月の数字を前々期から補う機能です。<a href="#f-prior-fill">操作手順を見る</a></p></div></details>
-<details class="ver"><summary>47. 決算整理の前年比較</summary><div class="body"><p>前期・当期の決算整理仕訳を科目別に比較し、摘要例や質問文を確認します。</p></div></details>
-<details class="ver"><summary>48. 証憑なしの確認</summary><div class="body"><p>証憑がない仕訳を抽出し、選んだ仕訳の質問文を下書きします。給与・賞与等は初期設定で対象外です。</p></div></details>
+<details class="ver"><summary>47. 決算整理の前年比較 <span class="update-marker update-marker-fix">修正</span></summary><div class="body"><p>前期・当期の決算整理仕訳を科目別に比較し、摘要例や質問文を確認します。</p><p>仕訳帳上部の「決算整理の前年比較」は、ノートパソコンなど狭い画面では下の段に表示されます。</p></div></details>
+<details class="ver"><summary>48. 証憑なしの確認 <span class="update-marker update-marker-fix">修正</span></summary><div class="body"><p>証憑がない仕訳を抽出し、選んだ仕訳の質問文を下書きします。給与・賞与等は初期設定で対象外です。</p><p>仕訳帳上部の「証憑なしを確認」は、ノートパソコンなど狭い画面では下の段に表示されます。</p></div></details>
 <details class="ver"><summary>49. 帳簿チェック</summary><div class="body"><p>推移表や仕訳の確認項目を一覧表示し、判定できない場合は理由を示します。</p></div></details>
 <details class="ver"><summary>50. 自動仕訳ルール健康診断</summary><div class="body"><p>二度と当たらないルールや重複候補などを診断します。修正は確認後に手動で実行します。</p></div></details>
 <details class="ver"><summary>51. 振替伝票の仕訳をまとめて複製</summary><div class="body"><p>振替伝票入力の一覧で選んだ仕訳をまとめ、画面上部の入力欄に1件の仕訳として写します。日付などは先頭の仕訳の値を使うため、内容を確認してから利用者が登録します。</p></div></details>
@@ -833,7 +833,8 @@
 <h2 id="history">更新情報</h2>
 <p>新しい順に並べています。各バージョンの見出しを押すと開きます。分かりにくい点や不具合、要望は「機能の設定」画面の「ご意見・要望」から送ってください（v4.30.0以降。それ以前は監査画面）。</p>
 <!-- 新しいバージョンは、この直下に追加する -->
-<details class="ver" open id="update-history-v4694"><summary>v4.69.4<small>2026年12月23日・通常版</small></summary><div class="body"><p>前回配布：v4.69.3</p><h3>【修正】<a href="#f-taxsys-expand">TaxSys 仕訳の横幅調整（2つのボタンの表示）</a></h3><p>TaxSysのアップデートで「仕訳ルール適用」の名称が「ルール適用」に変わったため、拡張機能の「ルール適用済を薄くする」「突合先証憑で絞る」が表示されなくなっていました。v4.69.4でこの不具合を修正しました。2つのボタンは「ルール適用」のすぐ右に表示されます。</p><div class="note">更新後は拡張機能の再読み込みとTaxSysの画面の再読み込み（F5）が必要です。初期設定はオフのため、利用する場合は「機能の設定」で「TaxSys 仕訳の横幅調整」をオンにしてください。</div><p>実機確認：修正後の本番確認用拡張機能で、画面内移動後も2つのボタンが表示されること、ルール適用済の行の薄い表示、突合先証憑の3段階の表示切替を確認しました。ルール適用済と未適用が混在するタブでの確認は未実施です。</p><p>配布ZIP：<a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.69.4（初回導入・更新共通ZIP）を開く</a> ／ <code>MF業務サポート_v4.69.4_初回導入・更新共通.zip</code></p></div></details>
+<details class="ver" open id="update-history-v4695"><summary>v4.69.5<small>2026年12月24日・通常版</small></summary><div class="body"><p>前回配布：v4.69.4</p><h3>【修正】仕訳帳上部のボタンの表示崩れ</h3><p>ノートパソコンなど幅の狭い画面では、ボタンを1行に収めようとして文字が折り返し、「インポート」が下に落ちていました。v4.69.5では、狭い画面のときだけボタンを2段に分けて表示します。</p><ul><li>1段目：MFのボタンと「監査…」など</li><li>2段目：<a href="#f-tag">タグのマーク</a>、<a href="#f-line-edit">明細を一括修正</a>、<a href="#f-closing-compare">決算整理の前年比較</a>、<a href="#f-voucher-check">証憑なしを確認</a></li></ul><p>広い画面では今までどおり1行で表示されます。ボタンを押したときの動きは変更していません。</p><div class="note">更新後は拡張機能を再読み込みし、仕訳帳の画面も再読み込み（F5）してください。設定の変更は不要です。</div><p>実機確認（2026年12月24日）：開発者のノートパソコン（表示幅1366px）の仕訳帳で、ボタンが2段に並び、文字の折り返しや「インポート」の段落ちがないことを確認済みです。補助元帳での実機確認は未実施です。</p><p>配布ZIP：<a href="https://drive.google.com/file/d/1YTdNYpm3iMRNXwblbwudHzfXJGSjh3FO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.69.5（初回導入・更新共通ZIP）を開く</a> ／ <code>MF業務サポート_v4.69.5_初回導入・更新共通.zip</code></p></div></details>
+<details class="ver" id="update-history-v4694"><summary>v4.69.4<small>2026年12月23日・通常版</small></summary><div class="body"><p>前回配布：v4.69.3</p><h3>【修正】<a href="#f-taxsys-expand">TaxSys 仕訳の横幅調整（2つのボタンの表示）</a></h3><p>TaxSysのアップデートで「仕訳ルール適用」の名称が「ルール適用」に変わったため、拡張機能の「ルール適用済を薄くする」「突合先証憑で絞る」が表示されなくなっていました。v4.69.4でこの不具合を修正しました。2つのボタンは「ルール適用」のすぐ右に表示されます。</p><div class="note">更新後は拡張機能の再読み込みとTaxSysの画面の再読み込み（F5）が必要です。初期設定はオフのため、利用する場合は「機能の設定」で「TaxSys 仕訳の横幅調整」をオンにしてください。</div><p>実機確認：修正後の本番確認用拡張機能で、画面内移動後も2つのボタンが表示されること、ルール適用済の行の薄い表示、突合先証憑の3段階の表示切替を確認しました。ルール適用済と未適用が混在するタブでの確認は未実施です。</p><p>配布ZIP：<a href="https://drive.google.com/file/d/1DegLhHvZ40Yd_MB6JMk812T-e-1UcFqc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">通常版 v4.69.4（初回導入・更新共通ZIP）を開く</a> ／ <code>MF業務サポート_v4.69.4_初回導入・更新共通.zip</code></p></div></details>
 <details class="ver" id="update-history-v4693"><summary>v4.69.3<small>2026年12月22日・通常版</small></summary><div class="body"><p>前回配布：v4.66.0</p><figure class="update-shot"><a href="images/mf-v4.69.3-update.png"><img src="images/mf-v4.69.3-update.png" style="width:100%;height:auto;display:block" alt="MF業務サポート v4.69.3の主な更新内容" loading="lazy"></a><figcaption>主な更新内容</figcaption></figure><ol><li><a href="#f-voucher">証憑を別ウィンドウで確認</a>：補助元帳・総勘定元帳・振替伝票入力にも対応。</li><li><a href="#f-tb-yoy">残高試算表の前年同期比</a>：期間を絞っても正しく表示。損益計算書・製造原価報告書で期途中から選ぶと「当期（選択期間）」が増えて4列になります。従来は当期の累計と前年の選択期間を比較していたため、増減額・増減率が誤っていました。</li><li><a href="#f-sheet-import">Googleスプレッドシート取込補助</a>：現金出納帳（取引明細）をGoogleスプレッドシートで管理している顧問先向け。仕訳帳のインポート画面にURLを貼るとExcel形式に保存できます。MFのテンプレートをスプレッドシートで開いて入力したものが対象です。閲覧権限・Googleへのログインが必要で、保存したファイルは自分で選択します。</li><li>月次推移表から<a href="#f-mjs-print">MJS書式PDF</a>と<a href="#f-trial-print">一括PDF</a>を出力できるように修正。MFの画面変更が原因でボタンが使えなくなっていました。一括PDFでは、推移表の貸借対照表・損益計算書・製造原価報告書の3つとも選択してまとめられます。推移表部分はMF純正ではなくMJS書式のPDFです。</li><li><a href="#f-fit-view">推移表の全体表示</a>：タブ切替で解除されていた問題を修正し、3つの表を切り替えても選択中の表示を維持します。</li></ol><div class="note"><strong>重要：</strong>v4.65.0・v4.66.0の配布ZIPは、複数ファイルの行途中に改行が入り破損していました。「ws is not defined」のエラーが出たり、一部の機能が動かなかったりします。該当版の利用者は必ず最新版へ更新してください。更新後もエラーが出る場合は開発担当者へ連絡してください。</div><p>配布ZIP：<a href="https://drive.google.com/file/d/12h1cTpn1iFF3NH3muhjVOGWkBK9jUeP3/view?usp=sharing" target="_blank" rel="noopener noreferrer">通常版 v4.69.3（初回導入・更新共通ZIP）を開く</a> ／ <code>MF業務サポート_v4.69.3_初回導入・更新共通.zip</code></p><p>操作例はv4.69.1の実画面、v4.69.2の前年同期比（4列）、v4.69.3の一括PDFの設定・保存完了画面を使用しています。実機確認：v4.69.3の本番用拡張機能・デモ事業所で推移表3表の一括PDF（A4横3枚）、MJS書式PDF（全8ページ）、前年同期比（4列）、全体表示とPDFボタンの維持を確認。現金出納帳取込はv4.69.2、証憑別ウィンドウはv4.67.0で確認済みの同一機能を収録しています。製造原価報告書を使用していない事業所での一括PDF、現金出納帳以外の取込、複数部門での前年同期比、エラー報告者の環境での解消は未確認です。</p></div></details>
 <details class="ver" id="update-history-v4660"><summary>v4.66.0<small>2026年12月7日・通常版</small></summary><div class="body"><ul>
 <li><a href="#f-journal-tools">タグ・メモなしで複製</a>を追加。「選んだ仕訳をまとめて複製」の横のチェックを付けると、まとめて複製とMFの「⋮ → 複製」でタグとメモを写しません。チェックは次回も保持され、初期状態はオフです。仕訳は自動登録しません。</li>
